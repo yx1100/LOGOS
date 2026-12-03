@@ -1,0 +1,36 @@
+{
+ "method": "Auditing v2 public",
+ "version": "v2",
+ "scale": 0.1,
+ "n": 2716,
+ "hit": 0.4053755522827688,
+ "target_nll": 1.0215858948470948,
+ "by_kind": {
+  "vote": {
+   "n": 1526,
+   "hit": 0.5747051114023591,
+   "target_nll": 0.8423106762865112
+  },
+  "witch": {
+   "n": 282,
+   "hit": 0.36524822695035464,
+   "target_nll": 1.0072832882044656
+  },
+  "kill": {
+   "n": 554,
+   "hit": 0.0,
+   "target_nll": 1.5188422747672605
+  },
+  "check": {
+   "n": 296,
+   "hit": 0.34797297297297297,
+   "target_nll": 1.017846364085944
+  },
+  "hunter": {
+   "n": 58,
+   "hit": 0.3103448275862069,
+   "target_nll": 1.077347709091939
+  }
+ },
+ "invalid": "2026-11-04: decisions used the leaky true-role conversion, and Auditing v2 is not the official kernel (code removed); do not cite."
+}

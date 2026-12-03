@@ -1,0 +1,14 @@
+{
+ "dataset": "avalonlogs",
+ "split": "455 test",
+ "kind": "makto",
+ "metrics": {
+  "rig": -0.0447712242603302,
+  "round_marginal_acc": 0.23539534493931322,
+  "round_map_acc": 0.23756219422829938,
+  "game_marginal_acc": 0.23593925690530856,
+  "game_map_acc": 0.23623932140596182,
+  "final_map_acc": 0.2523809578392532
+ },
+ "npz": "baselines/methods/avalogs_native/cache/avalogs_makto.npz"
+}

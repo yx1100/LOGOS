@@ -1,0 +1,210 @@
+{
+ "plain_eval": {
+  "model": "deepseek-flash",
+  "calls": 2716,
+  "prompt_tokens": 11572907,
+  "cache_hit_tokens": 9571200,
+  "cache_miss_tokens": 2001707,
+  "output_tokens_est": 5432,
+  "cost_peak_cny": 4.43,
+  "cost_offpeak_cny": 2.21,
+  "condition": "plain",
+  "by_kind": {
+   "vote": 1526,
+   "witch": 282,
+   "hunter": 58,
+   "kill": 554,
+   "check": 296
+  }
+ },
+ "plain_gate": {
+  "model": "deepseek-flash",
+  "calls": 2623,
+  "prompt_tokens": 11026122,
+  "cache_hit_tokens": 9077248,
+  "cache_miss_tokens": 1948874,
+  "output_tokens_est": 5246,
+  "cost_peak_cny": 4.3,
+  "cost_offpeak_cny": 2.15,
+  "condition": "plain",
+  "by_kind": {
+   "vote": 1448,
+   "witch": 281,
+   "hunter": 70,
+   "kill": 522,
+   "check": 302
+  }
+ },
+ "table": {
+  "model": "deepseek-flash",
+  "calls": 2716,
+  "prompt_tokens": 12079774,
+  "cache_hit_tokens": 9605632,
+  "cache_miss_tokens": 2474142,
+  "output_tokens_est": 5432,
+  "cost_peak_cny": 5.38,
+  "cost_offpeak_cny": 2.69,
+  "condition": "table",
+  "by_kind": {
+   "vote": 1526,
+   "witch": 282,
+   "hunter": 58,
+   "kill": 554,
+   "check": 296
+  }
+ },
+ "pointer": {
+  "model": "deepseek-flash",
+  "calls": 2716,
+  "prompt_tokens": 11627227,
+  "cache_hit_tokens": 9592896,
+  "cache_miss_tokens": 2034331,
+  "output_tokens_est": 5432,
+  "cost_peak_cny": 4.5,
+  "cost_offpeak_cny": 2.25,
+  "condition": "pointer",
+  "by_kind": {
+   "vote": 1526,
+   "witch": 282,
+   "hunter": 58,
+   "kill": 554,
+   "check": 296
+  }
+ },
+ "cot": {
+  "model": "deepseek-flash",
+  "calls": 2716,
+  "prompt_tokens": 11589203,
+  "cache_hit_tokens": 9571200,
+  "cache_miss_tokens": 2018003,
+  "output_tokens_est": 407400,
+  "cost_peak_cny": 7.68,
+  "cost_offpeak_cny": 3.84,
+  "condition": "cot",
+  "by_kind": {
+   "vote": 1526,
+   "witch": 282,
+   "hunter": 58,
+   "kill": 554,
+   "check": 296
+  }
+ },
+ "dose_0.0": {
+  "model": "deepseek-flash",
+  "calls": 300,
+  "prompt_tokens": 1285473,
+  "cache_hit_tokens": 944256,
+  "cache_miss_tokens": 341217,
+  "output_tokens_est": 600,
+  "cost_peak_cny": 0.73,
+  "cost_offpeak_cny": 0.36,
+  "condition": "dose_0.0",
+  "by_kind": {
+   "vote": 300,
+   "witch": 0,
+   "hunter": 0,
+   "kill": 0,
+   "check": 0
+  }
+ },
+ "dose_0.25": {
+  "model": "deepseek-flash",
+  "calls": 300,
+  "prompt_tokens": 1285473,
+  "cache_hit_tokens": 944256,
+  "cache_miss_tokens": 341217,
+  "output_tokens_est": 600,
+  "cost_peak_cny": 0.73,
+  "cost_offpeak_cny": 0.36,
+  "condition": "dose_0.25",
+  "by_kind": {
+   "vote": 300,
+   "witch": 0,
+   "hunter": 0,
+   "kill": 0,
+   "check": 0
+  }
+ },
+ "dose_0.5": {
+  "model": "deepseek-flash",
+  "calls": 300,
+  "prompt_tokens": 1285473,
+  "cache_hit_tokens": 944384,
+  "cache_miss_tokens": 341089,
+  "output_tokens_est": 600,
+  "cost_peak_cny": 0.72,
+  "cost_offpeak_cny": 0.36,
+  "condition": "dose_0.5",
+  "by_kind": {
+   "vote": 300,
+   "witch": 0,
+   "hunter": 0,
+   "kill": 0,
+   "check": 0
+  }
+ },
+ "dose_0.75": {
+  "model": "deepseek-flash",
+  "calls": 300,
+  "prompt_tokens": 1285473,
+  "cache_hit_tokens": 944512,
+  "cache_miss_tokens": 340961,
+  "output_tokens_est": 600,
+  "cost_peak_cny": 0.72,
+  "cost_offpeak_cny": 0.36,
+  "condition": "dose_0.75",
+  "by_kind": {
+   "vote": 300,
+   "witch": 0,
+   "hunter": 0,
+   "kill": 0,
+   "check": 0
+  }
+ },
+ "dose_1.0": {
+  "model": "deepseek-flash",
+  "calls": 300,
+  "prompt_tokens": 1285473,
+  "cache_hit_tokens": 944832,
+  "cache_miss_tokens": 340641,
+  "output_tokens_est": 600,
+  "cost_peak_cny": 0.72,
+  "cost_offpeak_cny": 0.36,
+  "condition": "dose_1.0",
+  "by_kind": {
+   "vote": 300,
+   "witch": 0,
+   "hunter": 0,
+   "kill": 0,
+   "check": 0
+  }
+ },
+ "pro_plain_eval": {
+  "model": "deepseek-v4-pro",
+  "calls": 2716,
+  "prompt_tokens": 11572907,
+  "cache_hit_tokens": 9571200,
+  "cache_miss_tokens": 2001707,
+  "output_tokens_est": 5432,
+  "cost_peak_cny": 21.03,
+  "cost_offpeak_cny": 10.52,
+  "condition": "plain",
+  "by_kind": {
+   "vote": 1526,
+   "witch": 282,
+   "hunter": 58,
+   "kill": 554,
+   "check": 296
+  }
+ },
+ "eval_all_flash_interleaved": {
+  "model": "deepseek-flash",
+  "calls": 12364,
+  "prompt_tokens": 53296476,
+  "cache_hit_tokens": 49880832,
+  "cache_miss_tokens": 3415644,
+  "output_tokens_est": 426696,
+  "cost_peak_cny": 12.24,
+  "cost_offpeak_cny": 6.12
+ }
+}

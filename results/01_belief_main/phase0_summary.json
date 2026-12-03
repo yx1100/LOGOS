@@ -1,0 +1,107 @@
+{
+  "date": "2026-09-23",
+  "setup": "0.8B-Base 重抽特征（弃票提及修正，另存当天池化 T），关系/结构特征用修正后的存活集合；训练 dev 600 + extra 584，评测确认集前 300 局 7,281 点；每项 3 个训练种子（0/1/2），逐点 NLL 取平均后做按局聚类 bootstrap",
+  "c1a": {
+    "slb_pair_rig_by_seed": [
+      0.2459,
+      0.2469,
+      0.2482
+    ],
+    "slb_pair_rig": 0.247,
+    "vs_audit_text": {
+      "audit_rig": 0.1771,
+      "diff": 0.0699,
+      "ci95": [
+        0.048,
+        0.0908
+      ]
+    },
+    "vs_audit_relational": {
+      "audit_rig": 0.207,
+      "diff": 0.04,
+      "ci95": [
+        0.0184,
+        0.0614
+      ]
+    },
+    "room_disjoint_41_games": {
+      "slb": 0.2612,
+      "audit": 0.1869,
+      "diff": 0.0743,
+      "ci95": [
+        0.0202,
+        0.1318
+      ]
+    },
+    "constraint_only_rig": 0.0124
+  },
+  "c1b": {
+    "slb_none_rig_by_seed": [
+      0.1927,
+      0.1937,
+      0.1946
+    ],
+    "slb_none_rig": 0.1937,
+    "pair_minus_none": 0.0534,
+    "ci95": [
+      0.0466,
+      0.0604
+    ],
+    "none_vs_audit_text": {
+      "diff": 0.0166,
+      "ci95": [
+        -0.0034,
+        0.0363
+      ]
+    }
+  },
+  "struct_baseline": {
+    "none_by_seed": [
+      0.1052,
+      0.1059,
+      0.1052
+    ],
+    "pair_by_seed": [
+      0.1524,
+      0.1525,
+      0.1525
+    ]
+  },
+  "scaling_600train_pair_pca512": {
+    "0.8B": [
+      0.2138,
+      0.2091,
+      0.2062
+    ],
+    "2B": [
+      0.2051,
+      0.2056,
+      0.207
+    ],
+    "4B": [
+      0.2048,
+      0.219,
+      0.2139
+    ],
+    "9B": [
+      0.2152,
+      0.23,
+      0.2231
+    ],
+    "note": "主干特征沿用旧抽取，只重算关系特征；单种子波动约 ±0.01，主干之间的差距要按均值看"
+  },
+  "c1p_seed0": {
+    "shared_consistency_kl": 0.0,
+    "independent_consistency_kl": 0.6113,
+    "seat_nll_shared": 4.8014,
+    "seat_nll_independent": 5.3471,
+    "private_gain_shared": {
+      "Werewolf": -3.9229,
+      "Seer": -2.1111,
+      "Witch": -1.6178,
+      "Hunter": -2.1408,
+      "Villager": -0.9596
+    }
+  },
+  "alive_fix_diagnosis": "4B 上新旧关系特征各跑 3 个种子，同种子只差约 0.001；单种子 0 的 0.2048 是训练波动，不是特征或泄露造成的"
+}

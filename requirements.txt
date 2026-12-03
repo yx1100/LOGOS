@@ -1,0 +1,13 @@
+# 本文方法与汇总脚本的依赖，版本取自 Mac 的 conda 环境 agent_harness（Python 3.12.12）。
+# GPU 环境参考：torch 2.11.0+cu128、transformers 5.17.0、accelerate 1.15.0，numpy 同为 2.5.3；
+# 信念端训练（fit_probe）在两边都跑过。各对比方法的官方代码依赖见 baselines/<方法>/official/ 自带的 requirements。
+numpy==2.5.3
+scipy==1.18.1
+torch==2.12.1
+transformers==5.22.0
+openpyxl==3.1.5
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.1
+# 发言行为解析与决策基准调用 OpenAI 兼容接口
+openai==1.59.3

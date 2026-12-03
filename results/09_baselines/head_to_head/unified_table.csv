@@ -1,0 +1,51 @@
+﻿track,method,dataset,metric,value,label,note
+A 信念,Thinker,FanLang-9,RIG_joint,,论文重实现,Thinker 是决策策略，无信念输出
+A 信念,Thinker,Avalon-NLU,RIG,0.0354,代理,native-role 信念代理
+A 信念,Thinker,AvalonLogs,RIG,0.0488,代理,结构化信念，仅信念
+A 信念,Thinker,Mafia,RIG,0.0292,代理,native-role 信念代理
+A 信念,DVM,FanLang-9,RIG_joint,0.016,论文重实现,Qwen3-4B Predictor + DPO v3c（dev 选出的最佳变体，修复偏好对后）；零样本 0.0098，GRPO 0.0116，DPO v1/v2 为负（偏好对捷径）
+A 信念,DVM,Avalon-NLU,RIG,0.0155,代理,纯 Predictor
+A 信念,DVM,AvalonLogs,RIG,0.0004,代理,dev 校准；原始 −0.6166（解析失败）
+A 信念,DVM,Mafia,RIG,0.0026,代理,纯 Predictor
+A 信念,MARBO,FanLang-9,RIG_joint,0.0217,官方代码,官方状态重建代码适配，无官方权重与训练数据；conf1100
+A 信念,MARBO,Avalon-NLU,RIG,0.029,官方代码,官方代码适配
+A 信念,MARBO,AvalonLogs,RIG,0.0234,官方代码,官方代码适配，已跑完
+A 信念,MARBO,Mafia,RIG,0.0306,官方代码,官方代码适配
+A 信念,MaKTO,FanLang-9,RIG_joint,,代理,MaKTO 是决策模型，无信念输出
+A 信念,MaKTO,Avalon-NLU,RIG,0.0486,代理,Qwen 状态重建代理
+A 信念,MaKTO,AvalonLogs,RIG,-0.0448,代理,解析失败诊断值，不可作为方法性能
+A 信念,MaKTO,Mafia,RIG,0.0343,代理,Qwen 状态重建代理
+A 信念,Auditing,FanLang-9,RIG_joint,0.0573,官方代码,官方 RuleBasedRealtimeBeliefUpdater，按 dev 选 v1（dev 0.0564 对 v2 0.0479）；v2 为 0.0450；旧值 0.0732、0.0797 已撤回（用了非公开死因）
+A 信念,Auditing,Avalon-NLU,RIG,0.0484,论文重实现,native-role 规则适配（官方代码仅支持 9 人狼人杀）
+A 信念,Auditing,AvalonLogs,RIG,0.0356,论文重实现,同上
+A 信念,Auditing,Mafia,RIG,0.0337,论文重实现,同上
+A 信念,GRAIL,FanLang-9,RIG_joint,0.2613,论文重实现,GRAIL 风格因子图适配；24 组网格在开发集选定（默认配置 0.2514）
+A 信念,GRAIL,Avalon-NLU,RIG,-0.0682,代理,5 折，因子图代理
+A 信念,GRAIL,AvalonLogs,RIG,0.0915,代理,角色级监督因子图适配（非官方 GRAIL），与本文同一 455 局划分、3 种子；官方复现版按阵营输出，阵营级 0.0771（本文 0.1628）
+A 信念,GRAIL,Mafia,RIG,0.0214,代理,因子图代理
+A 信念,CSP4SDG（参照）,FanLang-9,RIG_joint,0.1917,官方代码,官方框架调参
+A 信念,CSP4SDG（参照）,Avalon-NLU,RIG,0.0202,官方代码,strict
+A 信念,CSP4SDG（参照）,AvalonLogs,RIG,0.0227,官方代码,strict；论文权重 0.0484
+A 信念,CSP4SDG（参照）,Mafia,RIG,0.032,官方代码,strict
+A 信念,本文方法 LOGOS/SLB,FanLang-9,RIG_joint,0.4146,本文,"full_e2e4，conf1100（配对差：对 CSP4SDG +0.2229 [0.2147, 0.2310]）"
+A 信念,本文方法 LOGOS/SLB,Avalon-NLU,RIG,0.0818,本文,"主数字：LOGOS 仅用 AvalonLogs 1,822 局训练、零 NLU 数据迁移；语料内 5 折因子图（每折约 16 局训练）0.0246（带发言）/ 0.0161（无发言），对 CSP strict 的 RIG 差 +0.0044 [−0.034, 0.036]，MAP 准确率差 +0.163 [0.065, 0.266]"
+A 信念,本文方法 LOGOS/SLB,AvalonLogs,RIG,0.089,本文,"LOGOS 训练 1,822 局，455 局测试（nlu 口径 0.0818 见 results/08_cross_game）"
+A 信念,本文方法 LOGOS/SLB,Mafia,RIG,0.0234,本文,"语料内 5 折因子图（带发言，每折约 35 局训练）；无发言 0.0165；对 CSP strict 的 RIG 差 −0.0086 [−0.021, 0.002]，区间含 0；未做迁移（角色集合不同）"
+B 决策,Thinker,FanLang-9,hit,0.5037,论文重实现,v2 规则 Listener；银标 Listener 0.5803/0.8111（上界）；PPO 0.4982/0.9297 未提升
+B 决策,Thinker,FanLang-9,target_NLL,0.9153,论文重实现,v2 规则 Listener；银标 Listener 0.5803/0.8111（上界）；PPO 0.4982/0.9297 未提升
+B 决策,DVM,FanLang-9,hit,0.4683,论文重实现,Predictor 信念 + 决策读出
+B 决策,DVM,FanLang-9,target_NLL,0.9936,论文重实现,Predictor 信念 + 决策读出
+B 决策,MARBO,FanLang-9,hit,0.4334,代理,MARBO 风格笔记代理
+B 决策,MARBO,FanLang-9,target_NLL,1.1007,代理,MARBO 风格笔记代理
+B 决策,MaKTO,FanLang-9,hit,0.4113,代理,SFT-LoRA；官方流程 KTO（33 局自博弈，131 条）0.4017/1.0252，标 官方流程·缩小规模；基座 0.3925/1.0255
+B 决策,MaKTO,FanLang-9,target_NLL,1.0156,代理,SFT-LoRA；官方流程 KTO（33 局自博弈，131 条）0.4017/1.0252，标 官方流程·缩小规模；基座 0.3925/1.0255
+B 决策,Auditing,FanLang-9,hit,0.4389,官方代码,官方内核 v2；v1 0.4385/1.009
+B 决策,Auditing,FanLang-9,target_NLL,1.002,官方代码,官方内核 v2；v1 0.4385/1.009
+B 决策,GRAIL,FanLang-9,hit,0.5258,论文重实现,GRAIL 风格因子图；开发集调参版（默认配置 0.5162 / 0.9572）
+B 决策,GRAIL,FanLang-9,target_NLL,0.954,论文重实现,GRAIL 风格因子图；开发集调参版（默认配置 0.5162 / 0.9572）
+B 决策,CSP4SDG（参照）,FanLang-9,hit,0.4566,官方代码,
+B 决策,CSP4SDG（参照）,FanLang-9,target_NLL,1.0006,官方代码,
+B 决策,本文方法 信念单独,FanLang-9,hit,0.6532,本文,results/05_decision/decision_tables.json
+B 决策,本文方法 信念单独,FanLang-9,target_NLL,0.7417,本文,results/05_decision/decision_tables.json
+B 决策,本文方法 融合决策,FanLang-9,hit,0.6683,本文,"信念 + 语言模型融合，同一 2,716 点"
+B 决策,本文方法 融合决策,FanLang-9,target_NLL,0.7096,本文,"信念 + 语言模型融合，同一 2,716 点"

@@ -1,0 +1,85 @@
+{
+  "points": 743,
+  "unnamed": 420,
+  "text": 0.5962314939434724,
+  "text_unnamed": 0.5238095238095238,
+  "R_full": {
+    "plurality_top1": 0.3922480620155039,
+    "fusion_gain": 0.0,
+    "fusion_ci": [
+      0.0,
+      0.0
+    ],
+    "fusion_gain_unnamed": 0.0,
+    "fusion_ci_unnamed": [
+      0.0,
+      0.0
+    ],
+    "pure_r": 0.29071332436069985,
+    "pure_r_unnamed": 0.24761904761904763
+  },
+  "R_linear": {
+    "plurality_top1": 0.4821705426356589,
+    "fusion_gain": -0.0013458950201884479,
+    "fusion_ci": [
+      -0.0043,
+      0.0
+    ],
+    "fusion_gain_unnamed": -0.0023809523809523725,
+    "fusion_ci_unnamed": [
+      -0.0073,
+      0.0
+    ],
+    "pure_r": 0.4037685060565276,
+    "pure_r_unnamed": 0.3333333333333333
+  },
+  "R_no_today": {
+    "plurality_top1": 0.413953488372093,
+    "fusion_gain": 0.0,
+    "fusion_ci": [
+      0.0,
+      0.0
+    ],
+    "fusion_gain_unnamed": 0.0,
+    "fusion_ci_unnamed": [
+      0.0,
+      0.0
+    ],
+    "pure_r": 0.2812920592193809,
+    "pure_r_unnamed": 0.2619047619047619
+  },
+  "R_no_pair": {
+    "plurality_top1": 0.45891472868217054,
+    "fusion_gain": 0.0,
+    "fusion_ci": [
+      0.0,
+      0.0
+    ],
+    "fusion_gain_unnamed": 0.0,
+    "fusion_ci_unnamed": [
+      0.0,
+      0.0
+    ],
+    "pure_r": 0.33243606998654107,
+    "pure_r_unnamed": 0.34523809523809523
+  },
+  "R_no_z": {
+    "plurality_top1": 0.3891472868217054,
+    "fusion_gain": 0.0,
+    "fusion_ci": [
+      0.0,
+      0.0
+    ],
+    "fusion_gain_unnamed": 0.0,
+    "fusion_ci_unnamed": [
+      0.0,
+      0.0
+    ],
+    "pure_r": 0.2839838492597577,
+    "pure_r_unnamed": 0.21904761904761905
+  },
+  "K1": {
+    "acc": 0.4253028263795424,
+    "acc_unnamed": 0.3357142857142857
+  }
+}

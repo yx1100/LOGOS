@@ -1,0 +1,154 @@
+{
+ "method": "Thinker-native-belief-structural-proxy",
+ "dataset": "avalonlogs",
+ "split": "logs_main seed0 20% test (455 games)",
+ "n_games": 2277,
+ "n_test": 455,
+ "n_pool": 1822,
+ "n_dev": 300,
+ "config_selection": [
+  {
+   "config_idx": 0,
+   "config": {
+    "hidden": 64,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 40
+   },
+   "calibration": {
+    "shrink": 1.0,
+    "quest_weight": 0.35,
+    "rule_weight": 2.0
+   },
+   "dev_rig": 0.04728817224618979,
+   "params": 22597
+  },
+  {
+   "config_idx": 1,
+   "config": {
+    "hidden": 128,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 40
+   },
+   "calibration": {
+    "shrink": 1.0,
+    "quest_weight": 0.35,
+    "rule_weight": 2.0
+   },
+   "dev_rig": 0.04254405807742539,
+   "params": 86149
+  },
+  {
+   "config_idx": 2,
+   "config": {
+    "hidden": 128,
+    "dropout": 0.2,
+    "lr": 0.0003,
+    "weight_decay": 0.001,
+    "epochs": 40
+   },
+   "calibration": {
+    "shrink": 1.0,
+    "quest_weight": 0.35,
+    "rule_weight": 2.0
+   },
+   "dev_rig": 0.04527866419298031,
+   "params": 86149
+  },
+  {
+   "config_idx": 3,
+   "config": {
+    "hidden": 256,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 40
+   },
+   "calibration": {
+    "shrink": 1.0,
+    "quest_weight": 0.35,
+    "rule_weight": 2.0
+   },
+   "dev_rig": 0.05152301270888226,
+   "params": 336133
+  }
+ ],
+ "best": {
+  "config": {
+   "hidden": 256,
+   "dropout": 0.2,
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "epochs": 40
+  },
+  "calibration": {
+   "shrink": 1.0,
+   "quest_weight": 0.35,
+   "rule_weight": 2.0
+  },
+  "dev_rig": 0.05152301270888226
+ },
+ "metrics": {
+  "rig": 0.04875041916966438,
+  "round_marginal_acc": 0.24319566985659763,
+  "round_map_acc": 0.28882374457204774,
+  "game_marginal_acc": 0.24311199678278667,
+  "game_map_acc": 0.2907875519521507,
+  "final_map_acc": 0.36336997072775284,
+  "rounds": 1876,
+  "games": 455
+ },
+ "baselines": {
+  "uniform": {
+   "rig": 0.0,
+   "round_marginal_acc": 0.2222224622964859,
+   "round_map_acc": 0.2213930402165537,
+   "game_marginal_acc": 0.2222224622964859,
+   "game_map_acc": 0.22197802734898997,
+   "final_map_acc": 0.22197802734898997,
+   "rounds": 1876,
+   "games": 455
+  },
+  "csp_strict": {
+   "rig": 0.02273399382829666,
+   "round_marginal_acc": 0.22592540118676513,
+   "round_map_acc": 0.2249467004972226,
+   "game_marginal_acc": 0.22568672994827174,
+   "game_map_acc": 0.22463370500030097,
+   "final_map_acc": 0.22710623236802907,
+   "rounds": 1876,
+   "games": 455
+  },
+  "csp_paper_weights": {
+   "rig": 0.04839131608605385,
+   "round_marginal_acc": 0.23414062674461142,
+   "round_map_acc": 0.2539090320610924,
+   "game_marginal_acc": 0.23378853991791443,
+   "game_map_acc": 0.2531501888874031,
+   "final_map_acc": 0.30293040933844806,
+   "rounds": 1876,
+   "games": 455
+  }
+ },
+ "boot_vs_csp_strict": {
+  "rig": [
+   0.026016424845860465,
+   0.019573284504652004,
+   0.03215515098625706
+  ],
+  "marg": [
+   0.017425266834514917,
+   0.015243569034673683,
+   0.019609441850784715
+  ],
+  "map": [
+   0.06615384695184973,
+   0.0438153236789472,
+   0.08782112435211903
+  ]
+ },
+ "runtime_sec": 213.55411314964294
+}

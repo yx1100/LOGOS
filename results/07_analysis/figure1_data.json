@@ -1,0 +1,800 @@
+{
+ "psi_both_seer": {
+  "roles": [
+   "Werewolf",
+   "Seer",
+   "Witch",
+   "Hunter",
+   "Villager"
+  ],
+  "table": [
+   [
+    -0.878000020980835,
+    0.30799999833106995,
+    -0.07599999755620956,
+    -0.10999999940395355,
+    0.06599999964237213
+   ],
+   [
+    0.30799999833106995,
+    -0.0010000000474974513,
+    0.09200000017881393,
+    -0.164000004529953,
+    0.08399999886751175
+   ],
+   [
+    -0.07599999755620956,
+    0.09200000017881393,
+    -0.0010000000474974513,
+    -0.06700000166893005,
+    -0.22599999606609344
+   ],
+   [
+    -0.10999999940395355,
+    -0.164000004529953,
+    -0.06700000166893005,
+    -0.0,
+    -0.0949999988079071
+   ],
+   [
+    0.06599999964237213,
+    0.08399999886751175,
+    -0.22599999606609344,
+    -0.0949999988079071,
+    -0.1889999955892563
+   ]
+  ]
+ },
+ "game_id": "game_d2_20230811040901_92416",
+ "roles": {
+  "1": "Werewolf",
+  "2": "Seer",
+  "3": "Villager",
+  "4": "Witch",
+  "5": "Villager",
+  "6": "Werewolf",
+  "7": "Hunter",
+  "8": "Werewolf",
+  "9": "Villager"
+ },
+ "true_seer": 2,
+ "fake_seer": 1,
+ "trajectory": [
+  {
+   "k": 0,
+   "kind": "night_report",
+   "day": 1,
+   "seat": null,
+   "acts": [],
+   "p_seer_true": 0.11,
+   "p_seer_fake": 0.101
+  },
+  {
+   "k": 1,
+   "kind": "speech",
+   "day": 1,
+   "seat": 5,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ]
+   ],
+   "p_seer_true": 0.124,
+   "p_seer_fake": 0.114
+  },
+  {
+   "k": 2,
+   "kind": "speech",
+   "day": 1,
+   "seat": 4,
+   "acts": [],
+   "p_seer_true": 0.148,
+   "p_seer_fake": 0.134
+  },
+  {
+   "k": 3,
+   "kind": "speech",
+   "day": 1,
+   "seat": 3,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ]
+   ],
+   "p_seer_true": 0.18,
+   "p_seer_fake": 0.161
+  },
+  {
+   "k": 4,
+   "kind": "speech",
+   "day": 1,
+   "seat": 2,
+   "acts": [
+    [
+     "claim",
+     null,
+     "seer"
+    ],
+    [
+     "check",
+     3,
+     "good"
+    ],
+    [
+     "defend",
+     5,
+     null
+    ],
+    [
+     "defend",
+     3,
+     null
+    ]
+   ],
+   "p_seer_true": 0.535,
+   "p_seer_fake": 0.091
+  },
+  {
+   "k": 5,
+   "kind": "speech",
+   "day": 1,
+   "seat": 1,
+   "acts": [
+    [
+     "claim",
+     null,
+     "seer"
+    ],
+    [
+     "check",
+     3,
+     "good"
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "accuse",
+     3,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ]
+   ],
+   "p_seer_true": 0.722,
+   "p_seer_fake": 0.063
+  },
+  {
+   "k": 6,
+   "kind": "speech",
+   "day": 1,
+   "seat": 9,
+   "acts": [
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     3,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ]
+   ],
+   "p_seer_true": 0.69,
+   "p_seer_fake": 0.108
+  },
+  {
+   "k": 7,
+   "kind": "speech",
+   "day": 1,
+   "seat": 8,
+   "acts": [
+    [
+     "defend",
+     5,
+     null
+    ],
+    [
+     "defend",
+     4,
+     null
+    ],
+    [
+     "defend",
+     9,
+     null
+    ],
+    [
+     "accuse",
+     1,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     3,
+     null
+    ]
+   ],
+   "p_seer_true": 0.705,
+   "p_seer_fake": 0.108
+  },
+  {
+   "k": 8,
+   "kind": "speech",
+   "day": 1,
+   "seat": 7,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     1,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "defend",
+     9,
+     null
+    ],
+    [
+     "vote",
+     8,
+     null
+    ]
+   ],
+   "p_seer_true": 0.835,
+   "p_seer_fake": 0.09
+  },
+  {
+   "k": 9,
+   "kind": "speech",
+   "day": 1,
+   "seat": 6,
+   "acts": [
+    [
+     "vote",
+     8,
+     null
+    ],
+    [
+     "vote",
+     7,
+     null
+    ],
+    [
+     "check",
+     1,
+     "good"
+    ]
+   ],
+   "p_seer_true": 0.884,
+   "p_seer_fake": 0.074
+  },
+  {
+   "k": 10,
+   "kind": "vote",
+   "day": 1,
+   "seat": null,
+   "acts": [],
+   "p_seer_true": 0.934,
+   "p_seer_fake": 0.036
+  },
+  {
+   "k": 11,
+   "kind": "speech",
+   "day": 1,
+   "seat": 8,
+   "acts": [
+    [
+     "accuse",
+     1,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ]
+   ],
+   "p_seer_true": 0.939,
+   "p_seer_fake": 0.034
+  },
+  {
+   "k": 12,
+   "kind": "night_report",
+   "day": 2,
+   "seat": null,
+   "acts": [],
+   "p_seer_true": 0.957,
+   "p_seer_fake": 0.023
+  },
+  {
+   "k": 13,
+   "kind": "speech",
+   "day": 2,
+   "seat": 3,
+   "acts": [
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ]
+   ],
+   "p_seer_true": 0.956,
+   "p_seer_fake": 0.024
+  },
+  {
+   "k": 14,
+   "kind": "speech",
+   "day": 2,
+   "seat": 4,
+   "acts": [],
+   "p_seer_true": 0.956,
+   "p_seer_fake": 0.024
+  },
+  {
+   "k": 15,
+   "kind": "speech",
+   "day": 2,
+   "seat": 5,
+   "acts": [
+    [
+     "defend",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ]
+   ],
+   "p_seer_true": 0.954,
+   "p_seer_fake": 0.024
+  },
+  {
+   "k": 16,
+   "kind": "speech",
+   "day": 2,
+   "seat": 7,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     1,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "defend",
+     9,
+     null
+    ],
+    [
+     "vote",
+     8,
+     null
+    ]
+   ],
+   "p_seer_true": 0.959,
+   "p_seer_fake": 0.019
+  },
+  {
+   "k": 17,
+   "kind": "speech",
+   "day": 2,
+   "seat": 9,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "defend",
+     1,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ]
+   ],
+   "p_seer_true": 0.956,
+   "p_seer_fake": 0.021
+  },
+  {
+   "k": 18,
+   "kind": "speech",
+   "day": 2,
+   "seat": 1,
+   "acts": [],
+   "p_seer_true": 0.96,
+   "p_seer_fake": 0.017
+  },
+  {
+   "k": 19,
+   "kind": "vote",
+   "day": 2,
+   "seat": null,
+   "acts": [],
+   "p_seer_true": 0.972,
+   "p_seer_fake": 0.01
+  },
+  {
+   "k": 20,
+   "kind": "speech",
+   "day": 2,
+   "seat": 5,
+   "acts": [
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     9,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ]
+   ],
+   "p_seer_true": 0.97,
+   "p_seer_fake": 0.011
+  },
+  {
+   "k": 21,
+   "kind": "night_report",
+   "day": 3,
+   "seat": null,
+   "acts": [],
+   "p_seer_true": 0.969,
+   "p_seer_fake": 0.011
+  },
+  {
+   "k": 22,
+   "kind": "speech",
+   "day": 3,
+   "seat": 3,
+   "acts": [],
+   "p_seer_true": 0.969,
+   "p_seer_fake": 0.011
+  },
+  {
+   "k": 23,
+   "kind": "speech",
+   "day": 3,
+   "seat": 1,
+   "acts": [
+    [
+     "vote",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ]
+   ],
+   "p_seer_true": 0.965,
+   "p_seer_fake": 0.012
+  },
+  {
+   "k": 24,
+   "kind": "speech",
+   "day": 3,
+   "seat": 9,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     3,
+     null
+    ],
+    [
+     "defend",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ]
+   ],
+   "p_seer_true": 0.966,
+   "p_seer_fake": 0.011
+  },
+  {
+   "k": 25,
+   "kind": "speech",
+   "day": 3,
+   "seat": 7,
+   "acts": [
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ]
+   ],
+   "p_seer_true": 0.961,
+   "p_seer_fake": 0.013
+  }
+ ],
+ "top_worlds_at_decision": [
+  {
+   "roles": [
+    "Werewolf",
+    "Seer",
+    "Villager",
+    "Witch",
+    "Villager",
+    "Werewolf",
+    "Villager",
+    "Werewolf",
+    "Hunter"
+   ],
+   "p": 0.0572
+  },
+  {
+   "roles": [
+    "Werewolf",
+    "Seer",
+    "Villager",
+    "Witch",
+    "Werewolf",
+    "Villager",
+    "Villager",
+    "Werewolf",
+    "Hunter"
+   ],
+   "p": 0.0451
+  },
+  {
+   "roles": [
+    "Werewolf",
+    "Seer",
+    "Villager",
+    "Witch",
+    "Werewolf",
+    "Werewolf",
+    "Villager",
+    "Villager",
+    "Hunter"
+   ],
+   "p": 0.0341
+  },
+  {
+   "roles": [
+    "Werewolf",
+    "Seer",
+    "Hunter",
+    "Witch",
+    "Werewolf",
+    "Villager",
+    "Villager",
+    "Werewolf",
+    "Villager"
+   ],
+   "p": 0.0337
+  },
+  {
+   "roles": [
+    "Werewolf",
+    "Seer",
+    "Villager",
+    "Witch",
+    "Villager",
+    "Werewolf",
+    "Hunter",
+    "Werewolf",
+    "Villager"
+   ],
+   "p": 0.032
+  }
+ ],
+ "true_world_rank_at_decision": 5,
+ "decision": {
+  "kind": "vote",
+  "day": 3,
+  "seat": 3,
+  "point": 25,
+  "cand": [
+   1,
+   7,
+   9
+  ],
+  "cand_roles": {
+   "1": "Werewolf",
+   "7": "Hunter",
+   "9": "Villager"
+  },
+  "human": 1,
+  "belief": [
+   0.6859999895095825,
+   0.22599999606609344,
+   0.08699999749660492
+  ],
+  "llm": [
+   0.127,
+   0.865,
+   0.009
+  ],
+  "fused": [
+   0.717,
+   0.255,
+   0.028
+  ],
+  "alpha": 0.8601871817872048,
+  "llm_pick": 7,
+  "fusion_pick": 1,
+  "belief_source": "full_e2e4"
+ },
+ "first_vote_point": 9
+}

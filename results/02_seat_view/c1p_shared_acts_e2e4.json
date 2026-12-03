@@ -1,0 +1,44 @@
+{
+  "independent": false,
+  "gate": 0.22310003638267517,
+  "priv_perturb": {
+    "Werewolf": {
+      "contradiction_rate": 1.0,
+      "kl_when_still_legal": NaN
+    },
+    "Seer": {
+      "contradiction_rate": 0.9988730278564617,
+      "kl_when_still_legal": 0.0
+    },
+    "Witch": {
+      "contradiction_rate": 0.0,
+      "kl_when_still_legal": 0.24530062079429626
+    },
+    "Hunter": {
+      "contradiction_rate": 0.0,
+      "kl_when_still_legal": 0.0
+    },
+    "Villager": {
+      "contradiction_rate": 0.0,
+      "kl_when_still_legal": 0.0
+    }
+  },
+  "public_swap_kl": {
+    "Werewolf": 5.132033824920654,
+    "Seer": 4.594100475311279,
+    "Witch": 4.689089775085449,
+    "Hunter": 6.792601108551025,
+    "Villager": 7.061760902404785
+  },
+  "nll_pub": 5.367948532104492,
+  "nll_seat": 3.5827834606170654,
+  "nll_void": 5.36794900894165,
+  "consistency_kl": 0.0,
+  "by_role": {
+    "Werewolf": 2.18243408203125,
+    "Seer": 3.966214656829834,
+    "Witch": 4.413308620452881,
+    "Hunter": 3.5953710079193115,
+    "Villager": 4.574285984039307
+  }
+}

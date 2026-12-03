@@ -1,0 +1,46 @@
+{
+ "method": "MARBO state reconstruction (Qwen3-4B-Instruct-2507 zero-shot, observer role, notes carried forward)",
+ "calibration": {
+  "split": "dev, 300 games",
+  "smooth": 0.65,
+  "gamma": 0.5,
+  "dev_rig": 0.028126389575032995
+ },
+ "results": {
+  "conf300": {
+   "brier": 0.7263120428686797,
+   "marg_acc": 0.2790200114250183,
+   "map_ria": 0.3182865601489417,
+   "map_exact": 0.0,
+   "wolf_auc": 0.5531796465354535,
+   "id_seer": 0.23678066199697845,
+   "id_witch": 0.2638373849745914,
+   "id_hunter": 0.09820079659387447,
+   "vote_hit": 0.39580602883355176,
+   "vote_hit_human": 0.6192660550458715,
+   "vote_n": 1526,
+   "n_points": 7281,
+   "n_games": 300,
+   "nll_world": 8.940401240599387,
+   "rig_joint": 0.030147320386498255
+  },
+  "conf1100": {
+   "brier": 0.7314152078129522,
+   "marg_acc": 0.27556803822517395,
+   "map_ria": 0.31007545494895694,
+   "map_exact": 7.608902415826517e-05,
+   "wolf_auc": 0.5450276970569209,
+   "id_seer": 0.22571809016549363,
+   "id_witch": 0.24363705535476507,
+   "id_hunter": 0.09769830701921248,
+   "vote_hit": 0.3827274404871748,
+   "vote_hit_human": 0.6316663591068463,
+   "vote_n": 5419,
+   "n_points": 26285,
+   "n_games": 1100,
+   "nll_world": 9.018338109163365,
+   "rig_joint": 0.021692746728863233
+  }
+ },
+ "note": "no SFT/KTO; official prompt; checkpoints from belief_checkpoints.py"
+}

@@ -1,0 +1,24 @@
+{
+ "v1": {
+  "n_points": 26285,
+  "n_seat_views": 236565,
+  "nll_seat": 6.051393318648441,
+  "rig_seat": 0.3435462383013851,
+  "nll_public": 8.609830700039385,
+  "rig_public": 0.06600753694003492,
+  "gamma": 3.0,
+  "eps": 0.8,
+  "definition": "public official belief world score + additive hard masks (own role, known wolf / non-wolf) per observer seat"
+ },
+ "v2": {
+  "n_points": 26285,
+  "n_seat_views": 236565,
+  "nll_seat": 6.150921560589029,
+  "rig_seat": 0.3327494374033496,
+  "nll_public": 8.71417613074605,
+  "rig_public": 0.05468816850758407,
+  "gamma": 1.0,
+  "eps": 0.2,
+  "definition": "public official belief world score + additive hard masks (own role, known wolf / non-wolf) per observer seat"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "n_pairs": 300,
+ "n_unfinished_or_draw": 0,
+ "good_win_base": 0.4066666666666667,
+ "good_win_fusion": 0.6333333333333333,
+ "diff_fusion_minus_base": 0.22666666666666666,
+ "ci95": [
+  0.15,
+  0.30666666666666664
+ ],
+ "discordant": {
+  "base_lose_fusion_win": 112,
+  "base_win_fusion_lose": 44
+ },
+ "non_inferior_margin": 0.13,
+ "non_inferior": true,
+ "superior": true,
+ "days_mean": {
+  "base": 2.84,
+  "fusion": 2.8433333333333333
+ },
+ "llm_calls_mean": {
+  "base": 44.89,
+  "fusion": 89.07333333333334
+ },
+ "fusion_decisions": {
+  "n": 4212,
+  "fused_differs_from_llm": 0.36894586894586895,
+  "fused_equals_belief": 0.8107787274453941,
+  "belief_equals_llm": 0.48005698005698005,
+  "errors_fallback": 302
+ },
+ "arms": {
+  "sc": {
+   "n_pairs": 300,
+   "good_win": 0.38333333333333336,
+   "vs_base": {
+    "diff": -0.023333333333333334,
+    "ci95": [
+     -0.1,
+     0.05333333333333334
+    ]
+   },
+   "fusion_minus_arm": {
+    "diff": 0.25,
+    "ci95": [
+     0.17658333333333334,
+     0.32666666666666666
+    ]
+   },
+   "fusion_good_win_on_same_seeds": 0.6333333333333333
+  },
+  "pointer": {
+   "n_pairs": 300,
+   "good_win": 0.5466666666666666,
+   "vs_base": {
+    "diff": 0.14,
+    "ci95": [
+     0.06,
+     0.21666666666666667
+    ]
+   },
+   "fusion_minus_arm": {
+    "diff": 0.08666666666666667,
+    "ci95": [
+     0.01,
+     0.1634166666666662
+    ]
+   },
+   "fusion_good_win_on_same_seeds": 0.6333333333333333
+  }
+ }
+}

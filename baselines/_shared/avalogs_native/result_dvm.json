@@ -1,0 +1,15 @@
+{
+ "dataset": "avalonlogs",
+ "split": "455 test",
+ "kind": "dvm",
+ "n": 455,
+ "metrics": {
+  "rig": -0.7332153916358948,
+  "round_marginal_acc": 0.22435083325757688,
+  "round_map_acc": 0.2302771910055995,
+  "game_marginal_acc": 0.22475892948750886,
+  "game_map_acc": 0.231007331548593,
+  "final_map_acc": 0.2358974414539861
+ },
+ "cache": "baselines/methods/avalogs_native/cache/avalogs_dvm.jsonl"
+}

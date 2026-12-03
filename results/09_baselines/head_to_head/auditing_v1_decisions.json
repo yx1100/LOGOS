@@ -1,0 +1,36 @@
+{
+ "method": "Auditing v1 public",
+ "version": "v1",
+ "scale": 0.3,
+ "n": 2716,
+ "hit": 0.43519882179675995,
+ "target_nll": 1.0308134572380994,
+ "by_kind": {
+  "vote": {
+   "n": 1526,
+   "hit": 0.43184796854521623,
+   "target_nll": 1.0524755262218997
+  },
+  "witch": {
+   "n": 282,
+   "hit": 0.43617021276595747,
+   "target_nll": 1.0965681423259324
+  },
+  "kill": {
+   "n": 554,
+   "hit": 0.5108303249097473,
+   "target_nll": 0.8150460137921225
+  },
+  "check": {
+   "n": 296,
+   "hit": 0.36486486486486486,
+   "target_nll": 1.2040099776976392
+  },
+  "hunter": {
+   "n": 58,
+   "hit": 0.15517241379310345,
+   "target_nll": 1.318224752910495
+  }
+ },
+ "conversion": "P(candidate role in target set); fixed 2026-11-04 (earlier file used the true role)"
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-09-20",
+  "setup": "dev 600 games / 14,163 release points, split by game 80-20, Qwen3.5-0.8B-Base frozen, seat-addressed readout (own speech + mentions of that seat)",
+  "baseline_no_interaction": {
+    "world_nll": 7.9766,
+    "rig_joint": 0.1347,
+    "seat_nll": 1.3018,
+    "rig_seat": 0.1113,
+    "params": 14341
+  },
+  "ungated_rank_sweep_rig_joint": {
+    "0": 0.1347,
+    "1": 0.1122,
+    "2": 0.1093,
+    "4": 0.067,
+    "8": 0.0184
+  },
+  "gated_rank_x_inter_wd_rig_joint": {
+    "1x1": 0.1339,
+    "1x10": 0.134,
+    "1x100": 0.1345,
+    "2x1": 0.1347,
+    "2x10": 0.1346,
+    "2x100": 0.1346,
+    "4x1": 0.1332,
+    "4x10": 0.1332,
+    "4x100": 0.1345
+  },
+  "learned_gate_rank2": {
+    "abs_gate": 0.0001914,
+    "relative_contribution_to_scores": 0.001726
+  },
+  "shuffled_control_rig_joint": -0.0333,
+  "reading": [
+    "Ungated, every added rank monotonically lowers RIG — the term is pure extra capacity at this data size.",
+    "Gated from zero, the optimizer keeps it essentially off (|gate| 1.9e-4, 0.17% of the score) and RIG lands exactly on the no-interaction baseline.",
+    "Both features entering the term are independently pooled per seat, so the term can only express coupling that is already implied by the two marginals. The relational evidence for seat-pair structure in werewolf — who voted for whom, who defended whom — never reaches it."
+  ]
+}

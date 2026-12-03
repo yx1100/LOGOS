@@ -1,0 +1,21 @@
+{
+  "slb_files": [
+    "results/step2p64/full_e2e4_seed0.npz",
+    "results/step2p64/full_e2e4_seed1.npz",
+    "results/step2p64/full_e2e4_seed2.npz"
+  ],
+  "points": 7281,
+  "games": 300,
+  "slb_rig": 0.41250284961851125,
+  "audit_rig": 0.21371227461713704,
+  "nll_diff_audit_minus_slb": 1.8325129747390747,
+  "ci95": [
+    1.6799686938524245,
+    1.9839440912008284
+  ],
+  "rig_diff": 0.1987905879331707,
+  "rig_ci95": [
+    0.1822426192686554,
+    0.21521780077573993
+  ]
+}

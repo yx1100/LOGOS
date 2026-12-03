@@ -1,0 +1,1341 @@
+{
+ "game_id": "game_d2_20230815100725_92416",
+ "true_seer": 4,
+ "fake_seer": 7,
+ "fake_role": "Werewolf",
+ "counterclaim_point": 6,
+ "first_vote_point": 17,
+ "trajectory": [
+  {
+   "k": 0,
+   "kind": "night_report",
+   "day": 1,
+   "seat": null,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.098,
+    "fake": 0.121
+   },
+   "model_p_wolf": {
+    "true": 0.321,
+    "fake": 0.337
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.061,
+    "act_unary": -0.124,
+    "structure": -0.007,
+    "mech_pair": -0.017,
+    "act_pair": 0.008,
+    "pair_bias": -0.006
+   }
+  },
+  {
+   "k": 1,
+   "kind": "speech",
+   "day": 1,
+   "seat": 2,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.109,
+    "fake": 0.134
+   },
+   "model_p_wolf": {
+    "true": 0.335,
+    "fake": 0.347
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.068,
+    "act_unary": -0.118,
+    "structure": -0.007,
+    "mech_pair": -0.018,
+    "act_pair": 0.007,
+    "pair_bias": -0.013
+   }
+  },
+  {
+   "k": 2,
+   "kind": "speech",
+   "day": 1,
+   "seat": 3,
+   "acts": [
+    [
+     "defend",
+     3,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.125,
+    "fake": 0.155
+   },
+   "model_p_wolf": {
+    "true": 0.356,
+    "fake": 0.362
+   },
+   "audit_p_seer": {
+    "true": 0.114,
+    "fake": 0.114
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.071,
+    "act_unary": -0.114,
+    "structure": -0.006,
+    "mech_pair": -0.021,
+    "act_pair": 0.006,
+    "pair_bias": -0.021
+   }
+  },
+  {
+   "k": 3,
+   "kind": "speech",
+   "day": 1,
+   "seat": 4,
+   "acts": [
+    [
+     "claim",
+     null,
+     "seer"
+    ],
+    [
+     "check",
+     7,
+     "wolf"
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "vote",
+     7,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.247,
+    "fake": 0.167
+   },
+   "model_p_wolf": {
+    "true": 0.633,
+    "fake": 0.361
+   },
+   "audit_p_seer": {
+    "true": 0.504,
+    "fake": 0.001
+   },
+   "contribution_true_minus_fake": {
+    "language": -1.56,
+    "act_unary": 1.461,
+    "structure": 0.15,
+    "mech_pair": -0.063,
+    "act_pair": 0.342,
+    "pair_bias": -0.059
+   }
+  },
+  {
+   "k": 4,
+   "kind": "speech",
+   "day": 1,
+   "seat": 5,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "defend",
+     3,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.277,
+    "fake": 0.189
+   },
+   "model_p_wolf": {
+    "true": 0.604,
+    "fake": 0.376
+   },
+   "audit_p_seer": {
+    "true": 0.303,
+    "fake": 0.054
+   },
+   "contribution_true_minus_fake": {
+    "language": -1.558,
+    "act_unary": 1.453,
+    "structure": 0.151,
+    "mech_pair": -0.062,
+    "act_pair": 0.352,
+    "pair_bias": -0.066
+   }
+  },
+  {
+   "k": 5,
+   "kind": "speech",
+   "day": 1,
+   "seat": 6,
+   "acts": [
+    [
+     "defend",
+     5,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "defend",
+     3,
+     null
+    ],
+    [
+     "accuse",
+     4,
+     null
+    ],
+    [
+     "defend",
+     9,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.296,
+    "fake": 0.244
+   },
+   "model_p_wolf": {
+    "true": 0.574,
+    "fake": 0.399
+   },
+   "audit_p_seer": {
+    "true": 0.241,
+    "fake": 0.071
+   },
+   "contribution_true_minus_fake": {
+    "language": -1.645,
+    "act_unary": 1.344,
+    "structure": 0.198,
+    "mech_pair": -0.026,
+    "act_pair": 0.388,
+    "pair_bias": -0.068
+   }
+  },
+  {
+   "k": 6,
+   "kind": "speech",
+   "day": 1,
+   "seat": 7,
+   "acts": [
+    [
+     "claim",
+     null,
+     "seer"
+    ],
+    [
+     "check",
+     4,
+     "wolf"
+    ],
+    [
+     "check",
+     9,
+     "good"
+    ],
+    [
+     "accuse",
+     4,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "defend",
+     9,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.189,
+    "fake": 0.761
+   },
+   "model_p_wolf": {
+    "true": 0.785,
+    "fake": 0.224
+   },
+   "audit_p_seer": {
+    "true": 0.072,
+    "fake": 0.074
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.389,
+    "act_unary": -0.522,
+    "structure": -0.183,
+    "mech_pair": -0.134,
+    "act_pair": -0.334,
+    "pair_bias": -0.097
+   }
+  },
+  {
+   "k": 7,
+   "kind": "speech",
+   "day": 1,
+   "seat": 8,
+   "acts": [
+    [
+     "accuse",
+     3,
+     null
+    ],
+    [
+     "accuse",
+     4,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "defend",
+     7,
+     null
+    ],
+    [
+     "defend",
+     1,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.16,
+    "fake": 0.805
+   },
+   "model_p_wolf": {
+    "true": 0.822,
+    "fake": 0.182
+   },
+   "audit_p_seer": {
+    "true": 0.068,
+    "fake": 0.503
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.386,
+    "act_unary": -0.647,
+    "structure": -0.19,
+    "mech_pair": -0.124,
+    "act_pair": -0.5,
+    "pair_bias": -0.097
+   }
+  },
+  {
+   "k": 8,
+   "kind": "speech",
+   "day": 1,
+   "seat": 9,
+   "acts": [
+    [
+     "claim",
+     null,
+     "witch"
+    ],
+    [
+     "save",
+     4,
+     null
+    ],
+    [
+     "vote",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "check",
+     9,
+     "good"
+    ],
+    [
+     "defend",
+     4,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "defend",
+     8,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.436,
+    "fake": 0.534
+   },
+   "model_p_wolf": {
+    "true": 0.529,
+    "fake": 0.46
+   },
+   "audit_p_seer": {
+    "true": 0.157,
+    "fake": 0.121
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.152,
+    "act_unary": 0.128,
+    "structure": -0.158,
+    "mech_pair": -0.219,
+    "act_pair": 0.27,
+    "pair_bias": -0.081
+   }
+  },
+  {
+   "k": 9,
+   "kind": "speech",
+   "day": 1,
+   "seat": 1,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.455,
+    "fake": 0.525
+   },
+   "model_p_wolf": {
+    "true": 0.519,
+    "fake": 0.471
+   },
+   "audit_p_seer": {
+    "true": 0.158,
+    "fake": 0.12
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.129,
+    "act_unary": 0.023,
+    "structure": -0.166,
+    "mech_pair": -0.205,
+    "act_pair": 0.335,
+    "pair_bias": -0.089
+   }
+  },
+  {
+   "k": 10,
+   "kind": "self_destruct",
+   "day": 1,
+   "seat": 7,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.952,
+    "fake": 0.012
+   },
+   "model_p_wolf": {
+    "true": 0.019,
+    "fake": 0.988
+   },
+   "audit_p_seer": {
+    "true": 0.127,
+    "fake": 0.161
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.124,
+    "act_unary": -0.031,
+    "structure": 4.444,
+    "mech_pair": -0.289,
+    "act_pair": 0.347,
+    "pair_bias": -0.092
+   }
+  },
+  {
+   "k": 11,
+   "kind": "night_report",
+   "day": 2,
+   "seat": null,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.967,
+    "fake": 0.009
+   },
+   "model_p_wolf": {
+    "true": 0.014,
+    "fake": 0.991
+   },
+   "audit_p_seer": {
+    "true": 0.991,
+    "fake": 0.002
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.142,
+    "act_unary": -0.011,
+    "structure": 4.637,
+    "mech_pair": -0.188,
+    "act_pair": 0.338,
+    "pair_bias": -0.096
+   }
+  },
+  {
+   "k": 12,
+   "kind": "speech",
+   "day": 2,
+   "seat": 3,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "vote",
+     8,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.97,
+    "fake": 0.009
+   },
+   "model_p_wolf": {
+    "true": 0.013,
+    "fake": 0.991
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.134,
+    "act_unary": -0.014,
+    "structure": 4.639,
+    "mech_pair": -0.19,
+    "act_pair": 0.319,
+    "pair_bias": -0.092
+   }
+  },
+  {
+   "k": 13,
+   "kind": "speech",
+   "day": 2,
+   "seat": 2,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "defend",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     3,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.972,
+    "fake": 0.009
+   },
+   "model_p_wolf": {
+    "true": 0.012,
+    "fake": 0.991
+   },
+   "audit_p_seer": {
+    "true": 0.112,
+    "fake": 0.166
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.096,
+    "act_unary": 0.009,
+    "structure": 4.652,
+    "mech_pair": -0.194,
+    "act_pair": 0.307,
+    "pair_bias": -0.086
+   }
+  },
+  {
+   "k": 14,
+   "kind": "speech",
+   "day": 2,
+   "seat": 1,
+   "acts": [
+    [
+     "claim",
+     null,
+     "villager"
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "defend",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.976,
+    "fake": 0.01
+   },
+   "model_p_wolf": {
+    "true": 0.012,
+    "fake": 0.99
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.111,
+    "act_unary": 0.106,
+    "structure": 4.646,
+    "mech_pair": -0.216,
+    "act_pair": 0.204,
+    "pair_bias": -0.087
+   }
+  },
+  {
+   "k": 15,
+   "kind": "speech",
+   "day": 2,
+   "seat": 9,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.976,
+    "fake": 0.01
+   },
+   "model_p_wolf": {
+    "true": 0.012,
+    "fake": 0.99
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": -0.107,
+    "act_unary": 0.112,
+    "structure": 4.645,
+    "mech_pair": -0.218,
+    "act_pair": 0.202,
+    "pair_bias": -0.087
+   }
+  },
+  {
+   "k": 16,
+   "kind": "speech",
+   "day": 2,
+   "seat": 8,
+   "acts": [
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "defend",
+     4,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ],
+    [
+     "defend",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     1,
+     null
+    ],
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "vote",
+     1,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.978,
+    "fake": 0.008
+   },
+   "model_p_wolf": {
+    "true": 0.01,
+    "fake": 0.992
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.068,
+    "act_unary": 0.201,
+    "structure": 4.654,
+    "mech_pair": -0.221,
+    "act_pair": 0.265,
+    "pair_bias": -0.088
+   }
+  },
+  {
+   "k": 17,
+   "kind": "speech",
+   "day": 2,
+   "seat": 5,
+   "acts": [
+    [
+     "claim",
+     null,
+     "hunter"
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "defend",
+     2,
+     null
+    ],
+    [
+     "defend",
+     3,
+     null
+    ],
+    [
+     "vote",
+     1,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.981,
+    "fake": 0.006
+   },
+   "model_p_wolf": {
+    "true": 0.008,
+    "fake": 0.994
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.047,
+    "act_unary": 0.456,
+    "structure": 4.658,
+    "mech_pair": -0.154,
+    "act_pair": 0.384,
+    "pair_bias": -0.022
+   }
+  },
+  {
+   "k": 18,
+   "kind": "vote",
+   "day": 2,
+   "seat": null,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.98,
+    "fake": 0.006
+   },
+   "model_p_wolf": {
+    "true": 0.007,
+    "fake": 0.994
+   },
+   "audit_p_seer": {
+    "true": 0.049,
+    "fake": 0.002
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.054,
+    "act_unary": 0.469,
+    "structure": 4.654,
+    "mech_pair": -0.16,
+    "act_pair": 0.378,
+    "pair_bias": -0.007
+   }
+  },
+  {
+   "k": 19,
+   "kind": "speech",
+   "day": 2,
+   "seat": 1,
+   "acts": [
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "accuse",
+     1,
+     null
+    ],
+    [
+     "defend",
+     7,
+     null
+    ],
+    [
+     "defend",
+     8,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.983,
+    "fake": 0.005
+   },
+   "model_p_wolf": {
+    "true": 0.007,
+    "fake": 0.995
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.148,
+    "act_unary": 0.451,
+    "structure": 4.6,
+    "mech_pair": -0.135,
+    "act_pair": 0.351,
+    "pair_bias": -0.018
+   }
+  },
+  {
+   "k": 20,
+   "kind": "night_report",
+   "day": 3,
+   "seat": null,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.984,
+    "fake": 0.005
+   },
+   "model_p_wolf": {
+    "true": 0.007,
+    "fake": 0.994
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.153,
+    "act_unary": 0.462,
+    "structure": 4.599,
+    "mech_pair": -0.148,
+    "act_pair": 0.343,
+    "pair_bias": -0.018
+   }
+  },
+  {
+   "k": 21,
+   "kind": "speech",
+   "day": 3,
+   "seat": 8,
+   "acts": [
+    [
+     "vote",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.984,
+    "fake": 0.006
+   },
+   "model_p_wolf": {
+    "true": 0.007,
+    "fake": 0.994
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.134,
+    "act_unary": 0.461,
+    "structure": 4.594,
+    "mech_pair": -0.152,
+    "act_pair": 0.33,
+    "pair_bias": -0.02
+   }
+  },
+  {
+   "k": 22,
+   "kind": "speech",
+   "day": 3,
+   "seat": 5,
+   "acts": [
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "vote",
+     2,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.985,
+    "fake": 0.005
+   },
+   "model_p_wolf": {
+    "true": 0.007,
+    "fake": 0.995
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.161,
+    "act_unary": 0.441,
+    "structure": 4.594,
+    "mech_pair": -0.135,
+    "act_pair": 0.366,
+    "pair_bias": -0.002
+   }
+  },
+  {
+   "k": 23,
+   "kind": "speech",
+   "day": 3,
+   "seat": 3,
+   "acts": [
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "defend",
+     3,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.986,
+    "fake": 0.005
+   },
+   "model_p_wolf": {
+    "true": 0.006,
+    "fake": 0.995
+   },
+   "audit_p_seer": {
+    "true": 0.687,
+    "fake": 0.091
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.162,
+    "act_unary": 0.5,
+    "structure": 4.592,
+    "mech_pair": -0.139,
+    "act_pair": 0.467,
+    "pair_bias": -0.003
+   }
+  },
+  {
+   "k": 24,
+   "kind": "speech",
+   "day": 3,
+   "seat": 2,
+   "acts": [
+    [
+     "defend",
+     3,
+     null
+    ],
+    [
+     "accuse",
+     8,
+     null
+    ],
+    [
+     "defend",
+     8,
+     null
+    ],
+    [
+     "accuse",
+     7,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ],
+    [
+     "defend",
+     4,
+     null
+    ],
+    [
+     "defend",
+     1,
+     null
+    ],
+    [
+     "defend",
+     9,
+     null
+    ],
+    [
+     "accuse",
+     6,
+     null
+    ],
+    [
+     "accuse",
+     3,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "vote",
+     8,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.988,
+    "fake": 0.004
+   },
+   "model_p_wolf": {
+    "true": 0.006,
+    "fake": 0.996
+   },
+   "audit_p_seer": {
+    "true": 0.991,
+    "fake": 0.002
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.158,
+    "act_unary": 0.561,
+    "structure": 4.59,
+    "mech_pair": -0.142,
+    "act_pair": 0.547,
+    "pair_bias": -0.013
+   }
+  },
+  {
+   "k": 25,
+   "kind": "speech",
+   "day": 3,
+   "seat": 8,
+   "acts": [
+    [
+     "defend",
+     3,
+     null
+    ],
+    [
+     "defend",
+     4,
+     null
+    ],
+    [
+     "defend",
+     5,
+     null
+    ],
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "vote",
+     2,
+     null
+    ],
+    [
+     "accuse",
+     1,
+     null
+    ],
+    [
+     "vote",
+     1,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.987,
+    "fake": 0.004
+   },
+   "model_p_wolf": {
+    "true": 0.006,
+    "fake": 0.996
+   },
+   "audit_p_seer": {
+    "true": 0.989,
+    "fake": 0.001
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.142,
+    "act_unary": 0.543,
+    "structure": 4.581,
+    "mech_pair": -0.173,
+    "act_pair": 0.529,
+    "pair_bias": -0.015
+   }
+  },
+  {
+   "k": 26,
+   "kind": "speech",
+   "day": 3,
+   "seat": 2,
+   "acts": [
+    [
+     "accuse",
+     3,
+     null
+    ],
+    [
+     "accuse",
+     5,
+     null
+    ],
+    [
+     "accuse",
+     2,
+     null
+    ],
+    [
+     "defend",
+     8,
+     null
+    ]
+   ],
+   "model_p_seer": {
+    "true": 0.988,
+    "fake": 0.004
+   },
+   "model_p_wolf": {
+    "true": 0.006,
+    "fake": 0.996
+   },
+   "audit_p_seer": {
+    "true": 0.991,
+    "fake": 0.002
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.145,
+    "act_unary": 0.533,
+    "structure": 4.58,
+    "mech_pair": -0.168,
+    "act_pair": 0.518,
+    "pair_bias": -0.015
+   }
+  },
+  {
+   "k": 27,
+   "kind": "vote",
+   "day": 3,
+   "seat": null,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.989,
+    "fake": 0.004
+   },
+   "model_p_wolf": {
+    "true": 0.006,
+    "fake": 0.996
+   },
+   "audit_p_seer": {
+    "true": 0.543,
+    "fake": 0.085
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.148,
+    "act_unary": 0.539,
+    "structure": 4.564,
+    "mech_pair": -0.14,
+    "act_pair": 0.528,
+    "pair_bias": -0.014
+   }
+  },
+  {
+   "k": 28,
+   "kind": "vote",
+   "day": 3,
+   "seat": null,
+   "acts": [],
+   "model_p_seer": {
+    "true": 0.989,
+    "fake": 0.004
+   },
+   "model_p_wolf": {
+    "true": 0.005,
+    "fake": 0.996
+   },
+   "audit_p_seer": {
+    "true": 0.111,
+    "fake": 0.111
+   },
+   "contribution_true_minus_fake": {
+    "language": 0.137,
+    "act_unary": 0.517,
+    "structure": 4.583,
+    "mech_pair": -0.129,
+    "act_pair": 0.537,
+    "pair_bias": -0.005
+   }
+  }
+ ],
+ "aggregate": {
+  "model_first_vote": [
+   0.6501,
+   806
+  ],
+  "model_final": [
+   0.7196,
+   806
+  ],
+  "audit_first_vote": [
+   0.6205,
+   224
+  ],
+  "audit_final": [
+   0.6429,
+   224
+  ]
+ }
+}

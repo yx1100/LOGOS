@@ -1,0 +1,29 @@
+{
+ "method": "DVM Predictor (Qwen3-4B-Instruct-2507 + DPO LoRA) as streaming belief",
+ "calibration": {
+  "split": "dev first 300 games",
+  "smooth": 0.5,
+  "gamma": 0.25,
+  "dev_rig": -0.003668167661676769
+ },
+ "results": {
+  "conf300": {
+   "brier": 0.7458313688609479,
+   "marg_acc": 0.2605295181274414,
+   "map_ria": 0.27372613651970884,
+   "map_exact": 0.0001373437714599643,
+   "wolf_auc": 0.5040601239844807,
+   "id_seer": 0.18115643455569289,
+   "id_witch": 0.11014970471089136,
+   "id_hunter": 0.10836423568191182,
+   "vote_hit": 0.3689384010484928,
+   "vote_hit_human": 0.6192660550458715,
+   "vote_n": 1526,
+   "n_points": 7281,
+   "n_games": 300,
+   "nll_world": 9.278934119612256,
+   "rig_joint": -0.00657664881937281
+  }
+ },
+ "note": "queried at checkpoints (belief_checkpoints.py), carried forward; DPO on 1,200 extra-split checkpoints (chosen = true identities, rejected = zero-shot output), no PPO"
+}

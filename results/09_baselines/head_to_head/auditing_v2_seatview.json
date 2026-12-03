@@ -1,0 +1,10 @@
+{
+ "auditing": "v2 public + private hard masks",
+ "n_points": 26285,
+ "n_seat_views": 236565,
+ "nll_seat": 6.014691213694421,
+ "rig_seat": 0.3475276742435962,
+ "nll_public": null,
+ "public_rig": 0.07969868796328083,
+ "invalid": "2026-11-04: built on the non-official v2 replay (code removed); not reproducible, do not cite."
+}

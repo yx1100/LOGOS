@@ -1,0 +1,40 @@
+{
+ "method": "CSP4SDG-Werewolf",
+ "params": [
+  6.0,
+  0.1,
+  0.5,
+  0.2
+ ],
+ "n": 2716,
+ "hit": 0.4565537555228277,
+ "target_nll": 1.0006264931333664,
+ "by_kind": {
+  "vote": {
+   "n": 1526,
+   "hit": 0.44102228047182174,
+   "target_nll": 1.0453764385366486
+  },
+  "witch": {
+   "n": 282,
+   "hit": 0.4397163120567376,
+   "target_nll": 1.0342215693677255
+  },
+  "kill": {
+   "n": 554,
+   "hit": 0.51985559566787,
+   "target_nll": 0.7800566670134413
+  },
+  "check": {
+   "n": 296,
+   "hit": 0.43243243243243246,
+   "target_nll": 1.1030944998403522
+  },
+  "hunter": {
+   "n": 58,
+   "hit": 0.46551724137931033,
+   "target_nll": 1.2437803810932493
+  }
+ },
+ "conversion": "P(candidate role in target set); fixed 2026-11-04 (earlier file used the true role)"
+}

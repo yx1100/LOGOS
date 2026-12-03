@@ -1,0 +1,8 @@
+method,split,points,RIG,Brier,MAP,vote_hit,source
+"SLB (LOGOS, full_e2e4)","conf 1,100",26285,0.4146,0.5479042722654852,0.5158962652970643,0.5958048840499478,results/step2p64 + results/full_e2e4_acc.json
+"SLB (LOGOS, full_e2e4)",conf first 300,7281,0.41250284961851125,0.5504088239841923,0.5143931185683693,0.5834425513324596,results/c1a_e2e4_v3.json + eval_300_e2e4_audit_v3.json
+Per-prefix LLM audit (calibrated),conf first 300,7281,0.17872628217423614,0.6345278412497861,0.4476338720261258,0.4803407601572739,results/c1a_e2e4_v3.json
+Audit + same speech acts,conf first 300,7281,0.21371227461713704,,,,results/c1a_e2e4_acts.json
+"CSP4SDG-Werewolf (official framework, tuned)","conf 1,100",26285,0.19104789582775772,0.6668943757742424,0.40879673662629723,0.46041705111644216,results/head_to_head/csp4sdg_werewolf_conf1100.json
+"CSP4SDG-Werewolf (official framework, tuned)",conf first 300,7281,0.18264819562751278,0.6730543576731683,0.41303850203726594,0.4416775884665793,results/head_to_head/csp4sdg_werewolf_conf300.json
+Auditing v1 (official RuleBasedRealtimeBeliefUpdater),"conf 1,100",26285,0.0573,0.711,0.389,0.441,results/09_baselines/head_to_head/auditing_v2_official_track_a.json

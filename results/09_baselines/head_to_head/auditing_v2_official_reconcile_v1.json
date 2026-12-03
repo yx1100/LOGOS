@@ -1,0 +1,200 @@
+{
+ "belief_diff_scale1_nights_lock": {
+  "n_games": 200,
+  "n_points": 4849,
+  "points_differing": 3209,
+  "games_differing": 187,
+  "max_abs_diff": 0.35670900344848633,
+  "first_divergence_by_event_kind": {
+   "speech": 176,
+   "night_report": 11
+  },
+  "examples": [
+   {
+    "game": "game_d2_20230807123645_384312",
+    "event": 5,
+    "kind": "speech",
+    "text": "[6] 四、查杀验的四号玩家。因为我这张七号玩家说过，四号玩家拿狼拿匪都是那种没有营养的发言。所以说",
+    "max_abs_diff": 0.05053940415382385
+   },
+   {
+    "game": "game_d2_20230807154525_465578",
+    "event": 8,
+    "kind": "speech",
+    "text": "[5] 一金水九金，我对这张九号牌，一张金水牌，九号小玩家，我告诉你，你把三号牌给你发了一张金水牌，",
+    "max_abs_diff": 0.05053940415382385
+   },
+   {
+    "game": "game_d2_20230807180011_8300",
+    "event": 6,
+    "kind": "speech",
+    "text": "[7] 我是个预言家啊，我开了六十个金水啊，就为什么开眼就啊，我是奔查杀去的，我告诉你就为什么分查杀",
+    "max_abs_diff": 0.05053940415382385
+   },
+   {
+    "game": "game_d2_20230807185447_990726",
+    "event": 5,
+    "kind": "speech",
+    "text": "[7] 对，四号金水这个八号放了，好吧，直接放为啥呢？因为他这个视角说这张二是质疑不了三的，确实你在",
+    "max_abs_diff": 0.05053940415382385
+   },
+   {
+    "game": "game_d2_20230807193919_1688",
+    "event": 5,
+    "kind": "speech",
+    "text": "[8] 七十个查杀到吗？我拿我真诚度满满，告诉你。七是个狼人，七告诉你说放六去打掉五那六的发言，是不",
+    "max_abs_diff": 0.05053940415382385
+   }
+  ]
+ },
+ "belief_diff_scale1_nights_lock_second_claim_fixed": {
+  "n_games": 200,
+  "n_points": 4849,
+  "points_differing": 3207,
+  "games_differing": 187,
+  "max_abs_diff": 0.35670900344848633,
+  "first_divergence_by_event_kind": {
+   "speech": 176,
+   "night_report": 11
+  },
+  "examples": [
+   {
+    "game": "game_d2_20230807123645_384312",
+    "event": 5,
+    "kind": "speech",
+    "text": "[6] 四、查杀验的四号玩家。因为我这张七号玩家说过，四号玩家拿狼拿匪都是那种没有营养的发言。所以说",
+    "max_abs_diff": 0.020285844802856445
+   },
+   {
+    "game": "game_d2_20230807154525_465578",
+    "event": 8,
+    "kind": "speech",
+    "text": "[5] 一金水九金，我对这张九号牌，一张金水牌，九号小玩家，我告诉你，你把三号牌给你发了一张金水牌，",
+    "max_abs_diff": 0.020285844802856445
+   },
+   {
+    "game": "game_d2_20230807180011_8300",
+    "event": 6,
+    "kind": "speech",
+    "text": "[7] 我是个预言家啊，我开了六十个金水啊，就为什么开眼就啊，我是奔查杀去的，我告诉你就为什么分查杀",
+    "max_abs_diff": 0.020285844802856445
+   },
+   {
+    "game": "game_d2_20230807185447_990726",
+    "event": 5,
+    "kind": "speech",
+    "text": "[7] 对，四号金水这个八号放了，好吧，直接放为啥呢？因为他这个视角说这张二是质疑不了三的，确实你在",
+    "max_abs_diff": 0.020285844802856445
+   },
+   {
+    "game": "game_d2_20230807193919_1688",
+    "event": 5,
+    "kind": "speech",
+    "text": "[8] 七十个查杀到吗？我拿我真诚度满满，告诉你。七是个狼人，七告诉你说放六去打掉五那六的发言，是不",
+    "max_abs_diff": 0.020285844802856445
+   }
+  ]
+ },
+ "belief_diff_scale0.3_nights_lock_second_claim_fixed": {
+  "n_games": 200,
+  "n_points": 4849,
+  "points_differing": 3099,
+  "games_differing": 180,
+  "max_abs_diff": 0.10595357418060303,
+  "first_divergence_by_event_kind": {
+   "speech": 180
+  },
+  "examples": [
+   {
+    "game": "game_d2_20230807123645_384312",
+    "event": 5,
+    "kind": "speech",
+    "text": "[6] 四、查杀验的四号玩家。因为我这张七号玩家说过，四号玩家拿狼拿匪都是那种没有营养的发言。所以说",
+    "max_abs_diff": 0.0029405057430267334
+   },
+   {
+    "game": "game_d2_20230807154525_465578",
+    "event": 8,
+    "kind": "speech",
+    "text": "[5] 一金水九金，我对这张九号牌，一张金水牌，九号小玩家，我告诉你，你把三号牌给你发了一张金水牌，",
+    "max_abs_diff": 0.0029405057430267334
+   },
+   {
+    "game": "game_d2_20230807180011_8300",
+    "event": 6,
+    "kind": "speech",
+    "text": "[7] 我是个预言家啊，我开了六十个金水啊，就为什么开眼就啊，我是奔查杀去的，我告诉你就为什么分查杀",
+    "max_abs_diff": 0.0029405057430267334
+   },
+   {
+    "game": "game_d2_20230807185447_990726",
+    "event": 5,
+    "kind": "speech",
+    "text": "[7] 对，四号金水这个八号放了，好吧，直接放为啥呢？因为他这个视角说这张二是质疑不了三的，确实你在",
+    "max_abs_diff": 0.0029405057430267334
+   },
+   {
+    "game": "game_d2_20230807193919_1688",
+    "event": 5,
+    "kind": "speech",
+    "text": "[8] 七十个查杀到吗？我拿我真诚度满满，告诉你。七是个狼人，七告诉你说放六去打掉五那六的发言，是不",
+    "max_abs_diff": 0.0029405057430267334
+   }
+  ]
+ },
+ "hand_check": {
+  "start": [
+   0.314,
+   0.294,
+   0.131,
+   0.131,
+   0.131
+  ],
+  "official_sequential": [
+   0.0,
+   0.617,
+   0.108,
+   0.078,
+   0.197
+  ],
+  "earlier_adapter_single_normalise": [
+   0.0,
+   0.609,
+   0.11,
+   0.08,
+   0.201
+  ],
+  "observed_official": [
+   0.0,
+   0.617,
+   0.108,
+   0.078,
+   0.197
+  ],
+  "observed_earlier": [
+   0.0,
+   0.609,
+   0.11,
+   0.08,
+   0.201
+  ]
+ },
+ "ladder": {
+  "earlier_adapter_scale0.3": {
+   "rig_reported_json": 0.07321972124318654,
+   "rig_recomputed_gamma1_floor1e-6": 0.07655519092515473
+  },
+  "official_v1_scale0.3_nights_lock": {
+   "rig_gamma1_eps0": 0.07227290382972673
+  },
+  "official_v1_scale0.3_public_deaths_lock": {
+   "rig_gamma1_eps0": 0.020049639346942483
+  },
+  "official_v1_scale0.3_public_deaths_selfdestruct_dead": {
+   "rig_gamma1_eps0": 0.008528548759085153
+  },
+  "official_v1_scale0.3_public_deaths_dead_nohunteractor": {
+   "rig_gamma1_eps0": 0.008528548759085153
+  }
+ }
+}

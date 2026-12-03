@@ -1,0 +1,34 @@
+{
+ "method": "GRAIL-Werewolf (dev-tuned, 24-config grid)",
+ "n": 2716,
+ "hit": 0.5257731958762887,
+ "target_nll": 0.9539807425617515,
+ "by_kind": {
+  "vote": {
+   "n": 1526,
+   "hit": 0.4737876802096986,
+   "target_nll": 1.011744358443096
+  },
+  "witch": {
+   "n": 282,
+   "hit": 0.5,
+   "target_nll": 1.0440326631452985
+  },
+  "kill": {
+   "n": 554,
+   "hit": 0.6931407942238267,
+   "target_nll": 0.7041868139820467
+  },
+  "check": {
+   "n": 296,
+   "hit": 0.5371621621621622,
+   "target_nll": 1.0000999333562892
+  },
+  "hunter": {
+   "n": 58,
+   "hit": 0.3620689655172414,
+   "target_nll": 1.146957234259702
+  }
+ },
+ "conversion": "P(candidate role in target set); fixed 2026-11-04 (earlier file used the true role)"
+}

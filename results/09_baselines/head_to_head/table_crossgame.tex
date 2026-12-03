@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Method & RIG (360 worlds) & Camp RIG (15 pairs) & Test games \\
+\midrule
+LOGOS (1,822 training games) & 0.089 & 0.163 & 455 \\
+CSP4SDG default weights (same-parse reimplementation) & 0.048 & -- & 455 \\
+GRAIL (reproduction) & -- & 0.061 & 455 \\
+GRAIL (tuned) & -- & 0.077 & 455 \\
+\bottomrule
+\end{tabular}
+\caption{AvalonLogs head-to-head comparison (455 held-out games).}
+\end{table}

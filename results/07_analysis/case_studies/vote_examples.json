@@ -1,0 +1,420 @@
+{
+ "model_right_audit_wrong": [
+  {
+   "game_id": "game_d2_20230807154525_465578",
+   "day": 1,
+   "voter": 6,
+   "model_pick": [
+    2,
+    "Werewolf",
+    0.61
+   ],
+   "audit_pick": [
+    5,
+    "Seer",
+    0.473
+   ],
+   "human_vote": [
+    5,
+    "Seer"
+   ],
+   "claims": {
+    "8": "villager",
+    "9": "villager",
+    "1": "witch",
+    "2": "villager",
+    "3": "seer",
+    "5": "seer",
+    "6": "villager"
+   },
+   "check_reports": [
+    [
+     3,
+     9,
+     "good"
+    ],
+    [
+     5,
+     1,
+     "good"
+    ],
+    [
+     5,
+     9,
+     "good"
+    ]
+   ],
+   "wolves": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "game_id": "game_d2_20230807154525_465578",
+   "day": 1,
+   "voter": 8,
+   "model_pick": [
+    2,
+    "Werewolf",
+    0.699
+   ],
+   "audit_pick": [
+    5,
+    "Seer",
+    0.479
+   ],
+   "human_vote": [
+    3,
+    "Werewolf"
+   ],
+   "claims": {
+    "8": "villager",
+    "9": "villager",
+    "1": "witch",
+    "2": "villager",
+    "3": "seer",
+    "5": "seer",
+    "6": "villager"
+   },
+   "check_reports": [
+    [
+     3,
+     9,
+     "good"
+    ],
+    [
+     5,
+     1,
+     "good"
+    ],
+    [
+     5,
+     9,
+     "good"
+    ]
+   ],
+   "wolves": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "game_id": "game_d2_20230807154525_465578",
+   "day": 1,
+   "voter": 9,
+   "model_pick": [
+    2,
+    "Werewolf",
+    0.569
+   ],
+   "audit_pick": [
+    5,
+    "Seer",
+    0.435
+   ],
+   "human_vote": [
+    5,
+    "Seer"
+   ],
+   "claims": {
+    "8": "villager",
+    "9": "villager",
+    "1": "witch",
+    "2": "villager",
+    "3": "seer",
+    "5": "seer",
+    "6": "villager"
+   },
+   "check_reports": [
+    [
+     3,
+     9,
+     "good"
+    ],
+    [
+     5,
+     1,
+     "good"
+    ],
+    [
+     5,
+     9,
+     "good"
+    ]
+   ],
+   "wolves": [
+    2,
+    3,
+    7
+   ]
+  }
+ ],
+ "audit_right_model_wrong": [
+  {
+   "game_id": "game_d2_20230807123645_384312",
+   "day": 1,
+   "voter": 1,
+   "model_pick": [
+    4,
+    "Villager",
+    0.667
+   ],
+   "audit_pick": [
+    2,
+    "Werewolf",
+    0.581
+   ],
+   "human_vote": [
+    4,
+    "Villager"
+   ],
+   "claims": {
+    "1": "villager",
+    "9": "villager",
+    "8": "seer",
+    "6": "seer",
+    "4": "villager",
+    "2": "witch"
+   },
+   "check_reports": [
+    [
+     8,
+     2,
+     "wolf"
+    ],
+    [
+     6,
+     4,
+     "wolf"
+    ]
+   ],
+   "wolves": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "game_id": "game_d2_20230807123645_384312",
+   "day": 1,
+   "voter": 9,
+   "model_pick": [
+    4,
+    "Villager",
+    0.623
+   ],
+   "audit_pick": [
+    2,
+    "Werewolf",
+    0.579
+   ],
+   "human_vote": [
+    6,
+    "Werewolf"
+   ],
+   "claims": {
+    "1": "villager",
+    "9": "villager",
+    "8": "seer",
+    "6": "seer",
+    "4": "villager",
+    "2": "witch"
+   },
+   "check_reports": [
+    [
+     8,
+     2,
+     "wolf"
+    ],
+    [
+     6,
+     4,
+     "wolf"
+    ]
+   ],
+   "wolves": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "game_id": "game_d2_20230807123645_384312",
+   "day": 2,
+   "voter": 1,
+   "model_pick": [
+    8,
+    "Seer",
+    0.882
+   ],
+   "audit_pick": [
+    7,
+    "Werewolf",
+    0.536
+   ],
+   "human_vote": [
+    3,
+    "Witch"
+   ],
+   "claims": {
+    "1": "villager",
+    "9": "villager",
+    "8": "seer",
+    "6": "villager",
+    "4": "villager",
+    "2": "witch"
+   },
+   "check_reports": [
+    [
+     8,
+     2,
+     "wolf"
+    ],
+    [
+     6,
+     4,
+     "wolf"
+    ],
+    [
+     6,
+     4,
+     "wolf"
+    ],
+    [
+     6,
+     8,
+     "wolf"
+    ]
+   ],
+   "wolves": [
+    2,
+    6,
+    7
+   ]
+  }
+ ],
+ "both_wrong_human_right": [
+  {
+   "game_id": "game_d2_20230807185447_990726",
+   "day": 1,
+   "voter": 4,
+   "model_pick": [
+    2,
+    "Seer",
+    0.593
+   ],
+   "audit_pick": [
+    2,
+    "Seer",
+    0.664
+   ],
+   "human_vote": [
+    7,
+    "Werewolf"
+   ],
+   "claims": {
+    "2": "seer",
+    "1": "witch",
+    "9": "villager",
+    "7": "seer",
+    "6": "villager"
+   },
+   "check_reports": [
+    [
+     2,
+     6,
+     "good"
+    ],
+    [
+     7,
+     4,
+     "good"
+    ]
+   ],
+   "wolves": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "game_id": "game_d2_20230807194902_300",
+   "day": 1,
+   "voter": 7,
+   "model_pick": [
+    8,
+    "Hunter",
+    0.768
+   ],
+   "audit_pick": [
+    1,
+    "Villager",
+    0.514
+   ],
+   "human_vote": [
+    9,
+    "Werewolf"
+   ],
+   "claims": {
+    "3": "villager",
+    "9": "villager",
+    "8": "villager",
+    "6": "seer",
+    "5": "witch",
+    "4": "hunter"
+   },
+   "check_reports": [
+    [
+     6,
+     7,
+     "good"
+    ]
+   ],
+   "wolves": [
+    3,
+    4,
+    9
+   ]
+  },
+  {
+   "game_id": "game_d2_20230807200041_71999",
+   "day": 3,
+   "voter": 1,
+   "model_pick": [
+    7,
+    "Hunter",
+    0.488
+   ],
+   "audit_pick": [
+    7,
+    "Hunter",
+    0.411
+   ],
+   "human_vote": [
+    8,
+    "Werewolf"
+   ],
+   "claims": {
+    "5": "seer",
+    "6": "villager",
+    "7": "hunter",
+    "8": "hunter",
+    "9": "villager"
+   },
+   "check_reports": [
+    [
+     5,
+     9,
+     "good"
+    ]
+   ],
+   "wolves": [
+    4,
+    6,
+    8
+   ]
+  }
+ ]
+}

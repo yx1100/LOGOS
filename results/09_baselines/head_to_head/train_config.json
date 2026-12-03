@@ -1,0 +1,16 @@
+{
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "dataset": "ReneeYe/werewolf_game_reasoning: data/train_zh.parquet",
+  "dataset_examples": 12134,
+  "pilot_subset": 2000,
+  "method": "LoRA SFT (manual implementation; q_proj/v_proj rank 16, alpha 32)",
+  "trainable_parameters": 5898240,
+  "optimizer": "AdamW",
+  "lr": 1e-4,
+  "batch_size": 1,
+  "max_length": 1024,
+  "planned_steps": 2000,
+  "hardware": "1 x RTX 3090 24GB",
+  "api_cost": 0
+}

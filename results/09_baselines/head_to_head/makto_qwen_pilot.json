@@ -1,0 +1,328 @@
+{
+ "method": "MaKTO-Werewolf native environment",
+ "replacement_model": "Qwen/Qwen3-4B-Instruct-2507",
+ "model_params": "4B, bf16, one RTX 3090 (GPU1)",
+ "server": "baselines/qwen_openai_server.py, http://127.0.0.1:8101/v1",
+ "agent_patch": "baselines/makto_qwen: local agent type via openai.OpenAI base_url",
+ "native_role_set": "3 Werewolf / 1 Seer / 1 Guard / 1 Witch / 3 Villager",
+ "games": [
+  {
+   "id": 1,
+   "result": "Villager win",
+   "wall_clock_sec": 109.4
+  },
+  {
+   "id": 2,
+   "result": "Werewolf win",
+   "wall_clock_sec": 65.2
+  },
+  {
+   "id": 3,
+   "result": "Villager win",
+   "wall_clock_sec": 30.8
+  }
+ ],
+ "summary": {
+  "n": 3,
+  "villager_wins": 2,
+  "werewolf_wins": 1
+ },
+ "note": "Smoke test only; not a reproduction of the MaKTO 14B trained policy. The fourth game was stopped after the loop was terminated; only completed games are counted.",
+ "log_root": "results/head_to_head/makto_qwen_pilot_logs",
+ "training_pilot": {
+  "base_model": "Qwen3-4B-Instruct-2507",
+  "data": "ReneeYe/werewolf_game_reasoning train_zh.parquet, 2000 examples",
+  "method": "LoRA rank 16 on q_proj/v_proj, 5,898,240 trainable params",
+  "steps": 300,
+  "max_len": 1024,
+  "batch": 1,
+  "lr": 0.0001,
+  "wall_clock_sec": 108,
+  "final_step_loss": 1.1628,
+  "adapter": "results/head_to_head/qwen4b_makto_lora_pilot.pt",
+  "log": "results/head_to_head/train_pilot.log"
+ },
+ "training_pilot_2k": {
+  "base_model": "Qwen3-4B-Instruct-2507",
+  "data": "train_zh.parquet 2000 examples",
+  "steps": 2000,
+  "wall_clock_sec": 736,
+  "final_step_loss": 0.6479,
+  "adapter": "results/head_to_head/qwen4b_makto_lora_2ksteps.pt",
+  "log": "results/head_to_head/train_2ksteps.log"
+ },
+ "lora_2k_game": {
+  "result": "Villager win",
+  "wall_clock_sec": 61.0,
+  "log": "results/head_to_head/makto_qwen_pilot_logs/game_lora2k_1"
+ },
+ "decision_benchmark": {
+  "method": "MaKTO-Werewolf (v3 prompt, Qwen3-4B-Instruct-2507 + MaKTO LoRA)",
+  "temperature": 1.0,
+  "n": 2716,
+  "hit": 0.39690721649484534,
+  "target_nll": 1.1723211091813213,
+  "by_kind": {
+   "vote": {
+    "n": 1526,
+    "hit": 0.3984272608125819,
+    "target_nll": 1.1691343843267652
+   },
+   "witch": {
+    "n": 282,
+    "hit": 0.32978723404255317,
+    "target_nll": 1.2422539810283317
+   },
+   "kill": {
+    "n": 554,
+    "hit": 0.45126353790613716,
+    "target_nll": 1.0873821766669791
+   },
+   "check": {
+    "n": 296,
+    "hit": 0.3614864864864865,
+    "target_nll": 1.2298578881219904
+   },
+   "hunter": {
+    "n": 58,
+    "hit": 0.3448275862068966,
+    "target_nll": 1.4338237697624014
+   }
+  }
+ },
+ "decision_benchmark_tuned": {
+  "method": "MaKTO-Werewolf (v3 prompt, Qwen3-4B-Instruct-2507 + MaKTO LoRA)",
+  "track": "B decision",
+  "decision_only": true,
+  "model": "Qwen3-4B-Instruct-2507",
+  "adapter": "results/head_to_head/qwen4b_makto_lora_2ksteps.pt",
+  "protocol": {
+   "data": "FanLang-9 confirmation games 0-299",
+   "eval_points": 2716,
+   "gate_points": 2623,
+   "gate_range": "confirmation games 300-599",
+   "distribution": "softmax over candidate next-token log-probs after MaKTO v3 answer prefix; per-kind temperature tuned on gate",
+   "target": {
+    "vote": [
+     0
+    ],
+    "witch": [
+     0
+    ],
+    "hunter": [
+     0
+    ],
+    "kill": [
+     1,
+     2,
+     3
+    ],
+    "check": [
+     0
+    ]
+   }
+  },
+  "tuning": {
+   "vote": {
+    "temperature": 0.7,
+    "gate_target_nll": 1.0356777911147232,
+    "n": 1448
+   },
+   "witch": {
+    "temperature": 0.9,
+    "gate_target_nll": 1.0956242025167082,
+    "n": 281
+   },
+   "kill": {
+    "temperature": 2.5,
+    "gate_target_nll": 0.7904568937809715,
+    "n": 522
+   },
+   "check": {
+    "temperature": 6.0,
+    "gate_target_nll": 1.1513421543908722,
+    "n": 302
+   },
+   "hunter": {
+    "temperature": 0.5,
+    "gate_target_nll": 1.0678890255590285,
+    "n": 70
+   }
+  },
+  "calibration": {
+   "mode": "mean_bias",
+   "gate_compare": {
+    "raw": {
+     "hit": 0.3903926801372474,
+     "target_nll": 1.0671051297907348
+    },
+    "mean_bias": {
+     "hit": 0.43804803659931374,
+     "target_nll": 1.0478561262890993
+    }
+   },
+   "mean_bias": {
+    "vote": {
+     "1": -12.704617956248788,
+     "2": -12.920875648600552,
+     "3": -13.262694271120882,
+     "4": -12.869292509299202,
+     "5": -13.520215247350222,
+     "6": -13.382590218569424,
+     "7": -12.151532185205102,
+     "8": -12.833958756257573,
+     "9": -11.881028894119337
+    },
+    "witch": {
+     "1": -8.312002726651112,
+     "2": -8.262911380977805,
+     "3": -7.321305547441755,
+     "4": -7.388009487457995,
+     "5": -7.028433270179308,
+     "6": -6.574336868891784,
+     "7": -5.055271059859033,
+     "8": -5.549189485575818,
+     "9": -5.047241098740521
+    },
+    "kill": {
+     "1": -4.116530933218487,
+     "2": -3.8287545871111304,
+     "3": -2.5470271541138567,
+     "4": -2.3056086065240406,
+     "5": -2.573918578463517,
+     "6": -2.260788936907634,
+     "7": -1.8642998753041566,
+     "8": -1.5632040498527229,
+     "9": -1.8145834946018808
+    },
+    "hunter": {
+     "1": -4.8987486145713115,
+     "2": -4.880731718106703,
+     "3": -3.807307853255161,
+     "4": -3.944425799629905,
+     "5": -4.086347021839836,
+     "6": -3.864367466223867,
+     "7": -2.845921513826951,
+     "8": -2.396835700670878,
+     "9": -2.5925125324207805
+    },
+    "check": {
+     "1": -11.692924912212884,
+     "2": -11.426790800961582,
+     "3": -10.569770889079317,
+     "4": -10.605606842535147,
+     "5": -10.753330362165297,
+     "6": -10.289903325504726,
+     "7": -8.875388827690712,
+     "8": -8.743868050367936,
+     "9": -8.731157055513107
+    }
+   },
+   "tuned": {
+    "vote": {
+     "temperature": 0.7,
+     "gate_target_nll": 1.0356777911147232,
+     "n": 1448
+    },
+    "witch": {
+     "temperature": 0.9,
+     "gate_target_nll": 1.0956242025167082,
+     "n": 281
+    },
+    "kill": {
+     "temperature": 2.5,
+     "gate_target_nll": 0.7904568937809715,
+     "n": 522
+    },
+    "check": {
+     "temperature": 6.0,
+     "gate_target_nll": 1.1513421543908722,
+     "n": 302
+    },
+    "hunter": {
+     "temperature": 0.5,
+     "gate_target_nll": 1.0678890255590285,
+     "n": 70
+    }
+   }
+  },
+  "gate": {
+   "n": 2623,
+   "hit": 0.43804803659931374,
+   "target_nll": 1.0478561262890993,
+   "by_kind": {
+    "vote": {
+     "n": 1448,
+     "hit": 0.42955801104972374,
+     "target_nll": 1.035677791114723
+    },
+    "witch": {
+     "n": 281,
+     "hit": 0.44483985765124556,
+     "target_nll": 1.0956242025167082
+    },
+    "kill": {
+     "n": 522,
+     "hit": 0.524904214559387,
+     "target_nll": 0.7904568937809715
+    },
+    "hunter": {
+     "n": 70,
+     "hit": 0.5,
+     "target_nll": 1.0678890255590285
+    },
+    "check": {
+     "n": 302,
+     "hit": 0.3079470198675497,
+     "target_nll": 1.5020663790470004
+    }
+   }
+  },
+  "n": 2716,
+  "hit": 0.4112665684830633,
+  "target_nll": 1.0155536267175627,
+  "by_kind": {
+   "vote": {
+    "n": 1526,
+    "hit": 0.39711664482306686,
+    "target_nll": 1.0565909416291792
+   },
+   "witch": {
+    "n": 282,
+    "hit": 0.37943262411347517,
+    "target_nll": 1.10415580650739
+   },
+   "kill": {
+    "n": 554,
+    "hit": 0.4729241877256318,
+    "target_nll": 0.8174986103825896
+   },
+   "check": {
+    "n": 296,
+    "hit": 0.3716216216216216,
+    "target_nll": 1.0904937050079462
+   },
+   "hunter": {
+    "n": 58,
+    "hit": 0.5517241379310345,
+    "target_nll": 1.0143718787824474
+   }
+  },
+  "reference_uniform": {
+   "expected_hit": 0.3707114804684761,
+   "target_nll": 1.027041586079592
+  },
+  "hit_ci95": [
+   0.3928479381443299,
+   0.43114874815905746
+  ],
+  "target_nll_ci95": [
+   1.0026061172472158,
+   1.0290845682212861
+  ],
+  "marbo": {
+   "status": "not_run",
+   "reason": "MARBO official code requires sequential state-reconstruction / belief-memory calls per game; no trained MARBO checkpoint is available. A no-belief run would be MaKTO-English, not MARBO. See NOTES.md section 6."
+  }
+ }
+}

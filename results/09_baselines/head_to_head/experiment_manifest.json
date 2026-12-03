@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-29",
+  "benchmark": "FanLang-9 9-player Werewolf, dev 600 + extra 584 training/tuning, confirmation 1,100 evaluation",
+  "primary_metric": "RIG_joint = 1 - NLL_world / ln(10080)",
+  "compute": "CPU-only constraint/rule baselines on Mac mini; no paid API calls and no large model training",
+  "methods": {
+    "CSP4SDG": {
+      "paper": "AAAI 2026, arXiv:2511.06175",
+      "repository": "https://github.com/Nortrom1213/CSP4SDG",
+      "commit": "7662c5cb25cb8babd438e7720116cd2ef4cd1942",
+      "adaptation": "official SDGModel + Werewolf RoleSchema + speech-act constraints; 90-config dev grid; best A_base=6, w_accuse=0.1, w_defend=0.5, w_vote=0.2",
+      "result": "conf 1,100 RIG 0.1917; first 300 RIG 0.1853",
+      "official_equivalence": "max abs marginal diff 7.605e-14 on 5 dev games"
+    },
+    "GRAIL": {
+      "paper": "ACL 2026, arXiv:2506.17788",
+      "repository": "https://github.com/shahabrrad/Bayesian-Avalon",
+      "result": "AvalonLogs 455 test, 1,822 training: LOGOS camp RIG 0.1628 vs GRAIL 0.0606 / tuned 0.0771"
+    },
+    "Auditing": {
+      "paper": "arXiv:2607.10814",
+      "note": "official repository is a closed-loop LLM platform; only v1 public-belief rules were replayed offline, component-level",
+      "result": "conf 1,100 RIG 0.0732"
+    }
+  },
+  "paused_for_user_decision": [
+    "Thinker (2402.02330): no training code/model; ChatGLM-6B listener + Thinker BC/PPO",
+    "DVM (2501.06695): no official code; ChatGLM3-6B SFT + PPO",
+    "MaKTO-Werewolf: Qwen2.5-14B SFT + vLLM + self-play",
+    "MARBO: MaKTO-based agent training/self-play",
+    "Auditing full platform: closed-loop LLM games require API"
+  ],
+  "not_applicable": ["BOND (CaSiNo negotiation)", "BSE (Tiger POMDP/red-team)", "ToMAP (debate persuasion)", "LBS/OBL/BAD (cooperative card games)"]
+}

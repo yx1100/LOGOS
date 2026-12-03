@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw data & large feature/prompt caches
+data/raw/
+data/*.npz
+data/games.jsonl
+data/games_pkmissing.jsonl
+data/sample_games.jsonl
+data/acts_raw_*.jsonl
+data/xgame_*.jsonl
+data/avalonlogs/
+data/open_llm_prompts.jsonl
+tools/deepseek_tokenizer/
+
+# Third-party upstream repos
+baselines/*/official/
+baselines/makto/qwen/
+
+# Model weights, checkpoints, caches, and logs
+*.pt
+*.safetensors
+*.ckpt
+*.log
+*.out
+*.npz
+baselines/**/cache/
+baselines/**/checkpoints/
+baselines/thinker/data/
+results/**/calls*.jsonl
+results/09_baselines/head_to_head/adapters/
+results/09_baselines/closed_loop_*/
+

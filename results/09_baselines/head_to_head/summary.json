@@ -1,0 +1,169 @@
+{
+ "main_benchmark": "FanLang-9 (9-player Werewolf), confirmation 1,100 games",
+ "main_rows": [
+  {
+   "method": "SLB (LOGOS, full_e2e4)",
+   "split": "conf 1,100",
+   "points": 26285,
+   "RIG": 0.4146,
+   "Brier": 0.5479042722654852,
+   "MAP": 0.5158962652970643,
+   "vote_hit": 0.5958048840499478,
+   "source": "results/step2p64 + results/full_e2e4_acc.json"
+  },
+  {
+   "method": "SLB (LOGOS, full_e2e4)",
+   "split": "conf first 300",
+   "points": 7281,
+   "RIG": 0.41250284961851125,
+   "Brier": 0.5504088239841923,
+   "MAP": 0.5143931185683693,
+   "vote_hit": 0.5834425513324596,
+   "source": "results/c1a_e2e4_v3.json + eval_300_e2e4_audit_v3.json"
+  },
+  {
+   "method": "Per-prefix LLM audit (calibrated)",
+   "split": "conf first 300",
+   "points": 7281,
+   "RIG": 0.17872628217423614,
+   "Brier": 0.6345278412497861,
+   "MAP": 0.4476338720261258,
+   "vote_hit": 0.4803407601572739,
+   "source": "results/c1a_e2e4_v3.json"
+  },
+  {
+   "method": "Audit + same speech acts",
+   "split": "conf first 300",
+   "points": 7281,
+   "RIG": 0.21371227461713704,
+   "Brier": null,
+   "MAP": null,
+   "vote_hit": null,
+   "source": "results/c1a_e2e4_acts.json"
+  },
+  {
+   "method": "CSP4SDG-Werewolf (official framework, tuned)",
+   "split": "conf 1,100",
+   "points": 26285,
+   "RIG": 0.19165265046961677,
+   "Brier": 0.6673948716139637,
+   "MAP": 0.40741867985543084,
+   "vote_hit": 0.4626314818232146,
+   "source": "results/head_to_head/csp4sdg_werewolf_conf1100.json"
+  },
+  {
+   "method": "CSP4SDG-Werewolf (official framework, tuned)",
+   "split": "conf first 300",
+   "points": 7281,
+   "RIG": 0.18534039385970036,
+   "Brier": 0.6719288692728591,
+   "MAP": 0.4110851683987242,
+   "vote_hit": 0.45150720838794234,
+   "source": "results/head_to_head/csp4sdg_werewolf_conf300.json"
+  },
+  {
+   "method": "Auditing v1 public belief (component-level reproduction)",
+   "split": "conf 1,100",
+   "points": 26285,
+   "RIG": 0.07321972124318654,
+   "Brier": 0.6978116879018296,
+   "MAP": 0.409249043603238,
+   "vote_hit": 0.4439933567078797,
+   "source": "results/head_to_head/auditing_werewolf_conf_full.json"
+  }
+ ],
+ "paired_deltas_vs_slb": {
+  "SLB_minus_CSP4SDG_conf1100": {
+   "delta_RIG": 0.22291173388248317,
+   "ci95": [
+    0.21467008637897458,
+    0.2310152260083589
+   ]
+  },
+  "SLB_minus_CSP4SDG_conf300": {
+   "delta_RIG": 0.22716244825256104,
+   "ci95": [
+    0.2106976383288332,
+    0.24249839660386394
+   ]
+  },
+  "SLB_minus_audit_conf300": {
+   "delta_RIG": 0.2337766191714608,
+   "ci95": [
+    0.21546686426545616,
+    0.251819311143584
+   ]
+  },
+  "SLB_minus_audit_acts_conf300": {
+   "delta_RIG": 0.1987905879331707,
+   "ci95": [
+    0.1822426192686554,
+    0.21521780077573993
+   ]
+  }
+ },
+ "cross_game": {
+  "AvalonLogs_455_test": {
+   "LOGOS_RIG_360worlds": 0.08897949755191803,
+   "CSP4SDG_default_weights_RIG_360worlds": 0.04839131608605385,
+   "LOGOS_minus_CSP4SDG": [
+    0.04058817900544388,
+    0.031049923132069692,
+    0.05016757710530294
+   ],
+   "GRAIL_camp_RIG": 0.06059687895079454,
+   "GRAIL_tuned_camp_RIG": 0.07708559681971867,
+   "LOGOS_camp_RIG": 0.16281403601169586,
+   "LOGOS_minus_GRAIL_tuned": [
+    0.0857284395725222,
+    0.07,
+    0.1008
+   ]
+  },
+  "official_csp4sdg_avalonlogs_round": {
+   "games": 1192,
+   "quests": 4974,
+   "rig": -1.97705608698869e-05,
+   "marginal_acc": 0.22672598359525664,
+   "map_acc": 0.24668275030156817
+  }
+ },
+ "method_selection": {
+  "implemented": [
+   "CSP4SDG (AAAI 2026): official SDGModel, adapted to Werewolf",
+   "GRAIL (ACL 2026): official code/reproduction on AvalonLogs",
+   "Auditing (2607.10814): public v1 belief rules, component-level reproduction"
+  ],
+  "paused_requires_training_or_api": [
+   "Thinker (2402.02330): no training code/model; 6B SFT + PPO",
+   "DVM (2501.06695): no official code; ChatGLM3-6B SFT + PPO",
+   "MaKTO-Werewolf: SFT of Qwen2.5-14B + vLLM self-play",
+   "MARBO: MaKTO-based agent training/self-play",
+   "Auditing full platform: LLM closed-loop games require API"
+  ],
+  "not_applicable_different_benchmark": [
+   "BOND (CaSiNo negotiation)",
+   "BSE (Tiger POMDP / red-team graph)",
+   "ToMAP (debate persuasion)",
+   "LBS/OBL/BAD (cooperative card games)"
+  ]
+ },
+ "csp4sdg_validation": {
+  "games": [
+   "game_d2_20230807113125_384312",
+   "game_d2_20230807140718_2288",
+   "game_d2_20230807164716_942003",
+   "game_d2_20230807170523_78190",
+   "game_d2_20230807173030_52888"
+  ],
+  "max_abs_diff": 6.816769371198461e-14
+ },
+ "sources": {
+  "c1a": "results/c1a_e2e4_v3.json",
+  "c1a_acts": "results/c1a_e2e4_acts.json",
+  "csp": "results/head_to_head/csp4sdg_werewolf_*.json",
+  "auditing": "results/head_to_head/auditing_werewolf_conf_full.json",
+  "grail": "results/grail_avalonlogs.json",
+  "xgame": "results/xgame_avalonlogs.json"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "method": "DVM Predictor (Qwen3-4B-Instruct-2507 zero-shot) as streaming belief",
+ "calibration": {
+  "split": "dev first 300 games",
+  "smooth": 0.5,
+  "gamma": 0.25,
+  "dev_rig": 0.011081862578298796
+ },
+ "results": {
+  "conf300": {
+   "brier": 0.7345395943798722,
+   "marg_acc": 0.2657535970211029,
+   "map_ria": 0.31228921546185656,
+   "map_exact": 0.0002746875429199286,
+   "wolf_auc": 0.5520972660503407,
+   "id_seer": 0.21714050267820353,
+   "id_witch": 0.15492377420683973,
+   "id_hunter": 0.10328251613789315,
+   "vote_hit": 0.39711664482306686,
+   "vote_hit_human": 0.6192660550458715,
+   "vote_n": 1526,
+   "n_points": 7281,
+   "n_games": 300,
+   "nll_world": 9.116812910222434,
+   "rig_joint": 0.01101022285646247
+  },
+  "conf1100": {
+   "brier": 0.7351013248922933,
+   "marg_acc": 0.26540911197662354,
+   "map_ria": 0.308240864033141,
+   "map_exact": 0.0007608902415826517,
+   "wolf_auc": 0.5516808166833914,
+   "id_seer": 0.19573901464713714,
+   "id_witch": 0.15130302453871028,
+   "id_hunter": 0.10956819478790185,
+   "vote_hit": 0.40542535523159257,
+   "vote_hit_human": 0.6316663591068463,
+   "vote_n": 5419,
+   "n_points": 26285,
+   "n_games": 1100,
+   "nll_world": 9.128059211298872,
+   "rig_joint": 0.009790226690608805
+  }
+ },
+ "note": "queried at checkpoints (belief_checkpoints.py), carried forward; no PPO/DPO"
+}

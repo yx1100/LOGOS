@@ -1,0 +1,1223 @@
+{
+ "CSP4SDG": {
+  "track_a_rig_conf1100": 0.19165265046961677,
+  "track_b": {
+   "method": "CSP4SDG-Werewolf",
+   "params": [
+    6.0,
+    0.1,
+    0.5,
+    0.2
+   ],
+   "n": 2716,
+   "hit": 0.4565537555228277,
+   "target_nll": 1.0006264931333664,
+   "by_kind": {
+    "vote": {
+     "n": 1526,
+     "hit": 0.44102228047182174,
+     "target_nll": 1.0453764385366486
+    },
+    "witch": {
+     "n": 282,
+     "hit": 0.4397163120567376,
+     "target_nll": 1.0342215693677255
+    },
+    "kill": {
+     "n": 554,
+     "hit": 0.51985559566787,
+     "target_nll": 0.7800566670134413
+    },
+    "check": {
+     "n": 296,
+     "hit": 0.43243243243243246,
+     "target_nll": 1.1030944998403522
+    },
+    "hunter": {
+     "n": 58,
+     "hit": 0.46551724137931033,
+     "target_nll": 1.2437803810932493
+    }
+   },
+   "conversion": "P(candidate role in target set); fixed 2026-11-04 (earlier file used the true role)"
+  },
+  "status": "complete (framework adaptation)"
+ },
+ "GRAIL": {
+  "track_a_rig_conf1100": 0.25139107066524946,
+  "track_b": {
+   "method": "GRAIL-Werewolf (factor-graph adaptation)",
+   "n": 2716,
+   "hit": 0.5162002945508101,
+   "target_nll": 0.9571531789678234,
+   "by_kind": {
+    "vote": {
+     "n": 1526,
+     "hit": 0.4639580602883355,
+     "target_nll": 1.0182084234601707
+    },
+    "witch": {
+     "n": 282,
+     "hit": 0.4645390070921986,
+     "target_nll": 1.0469416736654649
+    },
+    "kill": {
+     "n": 554,
+     "hit": 0.7003610108303249,
+     "target_nll": 0.693930150631128
+    },
+    "check": {
+     "n": 296,
+     "hit": 0.5135135135135135,
+     "target_nll": 1.0142547004873883
+    },
+    "hunter": {
+     "n": 58,
+     "hit": 0.39655172413793105,
+     "target_nll": 1.1370298811864659
+    }
+   },
+   "conversion": "P(candidate role in target set); fixed 2026-11-04 (earlier file used the true role)"
+  },
+  "status": "complete (factor-graph adaptation)"
+ },
+ "Auditing": {
+  "v1_rig": 0.07321972124318654,
+  "v1_decision": {
+   "method": "Auditing v1 public",
+   "version": "v1",
+   "scale": 0.3,
+   "n": 2716,
+   "hit": 0.43519882179675995,
+   "target_nll": 1.0308134572380994,
+   "by_kind": {
+    "vote": {
+     "n": 1526,
+     "hit": 0.43184796854521623,
+     "target_nll": 1.0524755262218997
+    },
+    "witch": {
+     "n": 282,
+     "hit": 0.43617021276595747,
+     "target_nll": 1.0965681423259324
+    },
+    "kill": {
+     "n": 554,
+     "hit": 0.5108303249097473,
+     "target_nll": 0.8150460137921225
+    },
+    "check": {
+     "n": 296,
+     "hit": 0.36486486486486486,
+     "target_nll": 1.2040099776976392
+    },
+    "hunter": {
+     "n": 58,
+     "hit": 0.15517241379310345,
+     "target_nll": 1.318224752910495
+    }
+   },
+   "conversion": "P(candidate role in target set); fixed 2026-11-04 (earlier file used the true role)"
+  },
+  "status": "v1 public only; v2 and its private seat view withdrawn 2026-11-04 (non-official kernel, code removed)"
+ },
+ "Thinker": {
+  "result": {
+   "method": "Thinker (arXiv:2402.02330) - minimal faithful adaptation",
+   "track": "decision-only (Track B)",
+   "listener": "rule",
+   "model": "Qwen3-4B-Instruct-2507 for Listener; MLP Thinker trained by BC",
+   "train_points": 10470,
+   "gate": {
+    "n": 2623,
+    "hit": 0.46359130766298134,
+    "target_nll": 1.248535391373831,
+    "by_kind": {
+     "vote": {
+      "n": 1448,
+      "hit": 0.4613259668508287,
+      "target_nll": 1.2072029473392576
+     },
+     "witch": {
+      "n": 281,
+      "hit": 0.4377224199288256,
+      "target_nll": 1.3976886427760504
+     },
+     "kill": {
+      "n": 522,
+      "hit": 0.5823754789272031,
+      "target_nll": 0.7598177097493586
+     },
+     "hunter": {
+      "n": 70,
+      "hit": 0.2714285714285714,
+      "target_nll": 1.8062634218454772
+     },
+     "check": {
+      "n": 302,
+      "hit": 0.33774834437086093,
+      "target_nll": 2.0233929509532955
+     }
+    }
+   },
+   "gate_identity": {
+    "acc": 0.47159740754860846,
+    "by_role": {
+     "狼人": {
+      "n": 7869,
+      "acc": 0.43550641758800357
+     },
+     "预言家": {
+      "n": 2623,
+      "acc": 0.006481128478841022
+     },
+     "女巫": {
+      "n": 2623,
+      "acc": 0.5394586351505909
+     },
+     "猎人": {
+      "n": 2623,
+      "acc": 0.0
+     },
+     "平民": {
+      "n": 7869,
+      "acc": 0.7973058838480112
+     }
+    }
+   },
+   "eval": {
+    "n": 2716,
+    "hit": 0.4852724594992636,
+    "target_nll": 1.1595517549443604,
+    "by_kind": {
+     "vote": {
+      "n": 1526,
+      "hit": 0.48230668414154654,
+      "target_nll": 1.2088001892973101
+     },
+     "witch": {
+      "n": 282,
+      "hit": 0.4326241134751773,
+      "target_nll": 1.3669452043467563
+     },
+     "kill": {
+      "n": 554,
+      "hit": 0.5848375451263538,
+      "target_nll": 0.7647572652729464
+     },
+     "check": {
+      "n": 296,
+      "hit": 0.38513513513513514,
+      "target_nll": 1.3970558600043326
+     },
+     "hunter": {
+      "n": 58,
+      "hit": 0.3793103448275862,
+      "target_nll": 1.4143253519466732
+     }
+    }
+   },
+   "eval_identity": {
+    "acc": 0.4709540173457699,
+    "by_role": {
+     "狼人": {
+      "n": 8148,
+      "acc": 0.43593519882179677
+     },
+     "预言家": {
+      "n": 2716,
+      "acc": 0.004050073637702504
+     },
+     "女巫": {
+      "n": 2716,
+      "acc": 0.5368188512518409
+     },
+     "猎人": {
+      "n": 2716,
+      "acc": 0.0
+     },
+     "平民": {
+      "n": 8148,
+      "acc": 0.7966372115856651
+     }
+    }
+   },
+   "config": {
+    "good": {
+     "hidden": 384,
+     "id_weight": 0.5,
+     "speech_hidden": 384,
+     "dropout": 0.1,
+     "lr": 0.001,
+     "weight_decay": 0.0001,
+     "batch": 64,
+     "epochs": 30
+    },
+    "wolf": {
+     "hidden": 256,
+     "id_weight": 0.1,
+     "speech_hidden": 256,
+     "dropout": 0.2,
+     "lr": 0.001,
+     "weight_decay": 0.0001,
+     "batch": 64,
+     "epochs": 30
+    }
+   }
+  },
+  "status": "BC-proxy done; PPO/self-play missing"
+ },
+ "DVM": {
+  "status": "complete decision-only (reimplementation; BC proxy)",
+  "result": {
+   "method": "DVM (arXiv:2501.06695) — Qwen3-4B-Instruct-2507 adaptation",
+   "track": "decision-only",
+   "protocol": {
+    "dataset": "FanLang-9 9-player Werewolf",
+    "train": "dev games 0-299 (2,667 decision points)",
+    "gate": "confirmation games 300-599 (2,623 points) — model selection",
+    "eval": "confirmation games 0-299 (2,716 points) — held out",
+    "paper_metrics": "top-1 target-role hit; target NLL"
+   },
+   "predictor": {
+    "model": "Qwen3-4B-Instruct-2507 (local, zero-shot)",
+    "gate_role_accuracy": {
+     "n_points": 2623,
+     "wolf_acc1": 0.8539839878002288,
+     "wolf_acc2": 0.3404498665650019,
+     "wolf_acc3": 0.031261913839115515,
+     "role_acc": 0.4083534544838377
+    },
+    "eval_role_accuracy": {
+     "n_points": 2716,
+     "wolf_acc1": 0.8571428571428571,
+     "wolf_acc2": 0.3391016200294551,
+     "wolf_acc3": 0.016936671575846832,
+     "role_acc": 0.40791196203567026
+    },
+    "coverage_gate": 1215,
+    "coverage_eval": 1265,
+    "gate_only": {
+     "n": 2623,
+     "hit": 0.4677849790316432,
+     "target_nll": 1.1808989340800131,
+     "by_kind": {
+      "vote": {
+       "n": 1448,
+       "hit": 0.4468232044198895,
+       "target_nll": 1.20703219420588
+      },
+      "witch": {
+       "n": 281,
+       "hit": 0.398576512455516,
+       "target_nll": 1.283995778859489
+      },
+      "kill": {
+       "n": 522,
+       "hit": 0.632183908045977,
+       "target_nll": 0.7182035150922431
+      },
+      "hunter": {
+       "n": 70,
+       "hit": 0.32857142857142857,
+       "target_nll": 1.4289793321410722
+      },
+      "check": {
+       "n": 302,
+       "hit": 0.38079470198675497,
+       "target_nll": 1.7019261089212516
+      }
+     }
+    },
+    "eval_only": {
+     "n": 2716,
+     "hit": 0.4377761413843888,
+     "target_nll": 1.1343938820902646,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.4089121887287025,
+       "target_nll": 1.213160683161907
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.3829787234042553,
+       "target_nll": 1.2415424577741776
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.5956678700361011,
+       "target_nll": 0.7521150087461093
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.3614864864864865,
+       "target_nll": 1.3046174096023382
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.3448275862068966,
+       "target_nll": 1.323743794347142
+      }
+     }
+    },
+    "paper_reference": {
+     "werewolf_acc1": 0.908,
+     "werewolf_acc2": 0.462,
+     "werewolf_acc3": 0.09
+    }
+   },
+   "decider": {
+    "config": {
+     "objective": "target",
+     "predictor": true,
+     "hidden": 64,
+     "dropout": 0.0,
+     "lr": 0.01,
+     "wd": 0.001,
+     "epochs": 30,
+     "patience": 99,
+     "batch_size": 128,
+     "select": "last",
+     "use_mlp": false,
+     "mix_lambda": 0.5
+    },
+    "training": "supervised SFT proxy (human action CE or target-role listwise CE)",
+    "gate": {
+     "n": 2623,
+     "hit": 0.48646587876477315,
+     "target_nll": 1.033144256536229,
+     "by_kind": {
+      "vote": {
+       "n": 1448,
+       "hit": 0.4654696132596685,
+       "target_nll": 1.0451106324837551
+      },
+      "witch": {
+       "n": 281,
+       "hit": 0.4626334519572954,
+       "target_nll": 1.0175227830875415
+      },
+      "kill": {
+       "n": 522,
+       "hit": 0.6168582375478927,
+       "target_nll": 0.7358594245309623
+      },
+      "hunter": {
+       "n": 70,
+       "hit": 0.45714285714285713,
+       "target_nll": 1.1507049069895843
+      },
+      "check": {
+       "n": 302,
+       "hit": 0.39072847682119205,
+       "target_nll": 1.4769050460795325
+      }
+     }
+    },
+    "eval": {
+     "n": 2716,
+     "hit": 0.4683357879234168,
+     "target_nll": 0.9954468999009811,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.4252948885976409,
+       "target_nll": 1.0563344306124378
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.4787234042553192,
+       "target_nll": 0.9965778042195371
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.6119133574007221,
+       "target_nll": 0.7654715351997364
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.41216216216216217,
+       "target_nll": 1.0740254486920853
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.46551724137931033,
+       "target_nll": 1.1836161191907648
+      }
+     }
+    },
+    "grid_size": 36,
+    "grid_highlights": {
+     "best_predictor": {
+      "config": {
+       "objective": "target",
+       "predictor": true,
+       "hidden": 64,
+       "dropout": 0.0,
+       "lr": 0.01,
+       "wd": 0.001,
+       "epochs": 30,
+       "patience": 99,
+       "batch_size": 128,
+       "select": "last",
+       "use_mlp": false,
+       "mix_lambda": 0.5
+      },
+      "gate": {
+       "n": 2623,
+       "hit": 0.48646587876477315,
+       "target_nll": 1.033144256536229,
+       "by_kind": {
+        "vote": {
+         "n": 1448,
+         "hit": 0.4654696132596685,
+         "target_nll": 1.0451106324837551
+        },
+        "witch": {
+         "n": 281,
+         "hit": 0.4626334519572954,
+         "target_nll": 1.0175227830875415
+        },
+        "kill": {
+         "n": 522,
+         "hit": 0.6168582375478927,
+         "target_nll": 0.7358594245309623
+        },
+        "hunter": {
+         "n": 70,
+         "hit": 0.45714285714285713,
+         "target_nll": 1.1507049069895843
+        },
+        "check": {
+         "n": 302,
+         "hit": 0.39072847682119205,
+         "target_nll": 1.4769050460795325
+        }
+       }
+      }
+     },
+     "best_no_predictor": {
+      "config": {
+       "objective": "target",
+       "predictor": false,
+       "hidden": 64,
+       "dropout": 0.0,
+       "lr": 0.003,
+       "wd": 0.001,
+       "epochs": 30,
+       "patience": 99,
+       "batch_size": 128,
+       "select": "last",
+       "use_mlp": false,
+       "mix_lambda": 0.5
+      },
+      "gate": {
+       "n": 2623,
+       "hit": 0.4258482653450248,
+       "target_nll": 1.0580618706427471,
+       "by_kind": {
+        "vote": {
+         "n": 1448,
+         "hit": 0.39226519337016574,
+         "target_nll": 1.0657081416260963
+        },
+        "witch": {
+         "n": 281,
+         "hit": 0.4377224199288256,
+         "target_nll": 1.0397797118712253
+        },
+        "kill": {
+         "n": 522,
+         "hit": 0.5498084291187739,
+         "target_nll": 0.7810828593696891
+        },
+        "hunter": {
+         "n": 70,
+         "hit": 0.5857142857142857,
+         "target_nll": 1.138473019047858
+        },
+        "check": {
+         "n": 302,
+         "hit": 0.32450331125827814,
+         "target_nll": 1.4985246180834315
+        }
+       }
+      }
+     },
+     "n_configs": 36
+    },
+    "blend": {
+     "selected_on_gate": {
+      "w_predictor": 0.0,
+      "n": 2623,
+      "hit": 0.48646587876477315,
+      "target_nll": 1.033144256536229,
+      "by_kind": {
+       "vote": {
+        "n": 1448,
+        "hit": 0.4654696132596685,
+        "target_nll": 1.0451106324837551
+       },
+       "witch": {
+        "n": 281,
+        "hit": 0.4626334519572954,
+        "target_nll": 1.0175227830875415
+       },
+       "kill": {
+        "n": 522,
+        "hit": 0.6168582375478927,
+        "target_nll": 0.7358594245309622
+       },
+       "hunter": {
+        "n": 70,
+        "hit": 0.45714285714285713,
+        "target_nll": 1.1507049069895843
+       },
+       "check": {
+        "n": 302,
+        "hit": 0.39072847682119205,
+        "target_nll": 1.4769050460795325
+       }
+      }
+     },
+     "grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+     ]
+    },
+    "temperature": {
+     "T": 1.4,
+     "gate_nll_at_T": 1.0315561515628657
+    },
+    "eval_blended": {
+     "n": 2716,
+     "hit": 0.4683357879234168,
+     "target_nll": 0.9954468999009811,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.4252948885976409,
+       "target_nll": 1.0563344306124378
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.4787234042553192,
+       "target_nll": 0.9965778042195371
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.6119133574007221,
+       "target_nll": 0.7654715351997364
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.41216216216216217,
+       "target_nll": 1.0740254486920853
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.46551724137931033,
+       "target_nll": 1.183616119190765
+      }
+     }
+    },
+    "eval_final": {
+     "n": 2716,
+     "hit": 0.4683357879234168,
+     "target_nll": 0.993558298627324,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.4252948885976409,
+       "target_nll": 1.0531227283484024
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.4787234042553192,
+       "target_nll": 0.997190990524024
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.6119133574007221,
+       "target_nll": 0.7671790450487614
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.41216216216216217,
+       "target_nll": 1.070536359081571
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.46551724137931033,
+       "target_nll": 1.1781938455037322
+      }
+     },
+     "hit_ci95": [
+      0.43983153598604796,
+      0.4971621525010393
+     ]
+    }
+   },
+   "baselines": {
+    "random": {
+     "n": 2716,
+     "hit": 0.3645066273932253,
+     "target_nll": 1.1443569840387287,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.336173001310616,
+       "target_nll": 1.1928920148620508
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.35106382978723405,
+       "target_nll": 1.214746047056249
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.463898916967509,
+       "target_nll": 0.9177937628810421
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.3581081081081081,
+       "target_nll": 1.207513408520797
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.25862068965517243,
+       "target_nll": 1.366900950716933
+      }
+     }
+    },
+    "votecount": {
+     "n": 2716,
+     "hit": 0.453240058910162,
+     "target_nll": 3.209902332000956,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.42201834862385323,
+       "target_nll": 2.8575688887168127
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.46099290780141844,
+       "target_nll": 5.366917534688717
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.5523465703971119,
+       "target_nll": 3.038718239660246
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.41216216216216217,
+       "target_nll": 3.104757652409147
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.5,
+       "target_nll": 4.16406370457999
+      }
+     }
+    },
+    "human_choice": {
+     "n": 2716,
+     "hit": 0.6255522827687776,
+     "target_nll": 7.518746163454146,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.6192660550458715,
+       "target_nll": 7.630286704946659
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.6808510638297872,
+       "target_nll": 6.397458949821005
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.6913357400722022,
+       "target_nll": 6.221740488147339
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.44932432432432434,
+       "target_nll": 11.088022202066957
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.7931034482758621,
+       "target_nll": 4.20887658789464
+      }
+     }
+    },
+    "belief_pointer": {
+     "n": 2716,
+     "hit": 0.6296023564064801,
+     "target_nll": 0.8057446537245095,
+     "by_kind": {
+      "vote": {
+       "n": 1526,
+       "hit": 0.5707732634338138,
+       "target_nll": 0.8650894602179642
+      },
+      "witch": {
+       "n": 282,
+       "hit": 0.5602836879432624,
+       "target_nll": 0.9201739178709853
+      },
+      "kill": {
+       "n": 554,
+       "hit": 0.8303249097472925,
+       "target_nll": 0.5641751300570382
+      },
+      "check": {
+       "n": 296,
+       "hit": 0.625,
+       "target_nll": 0.8210573116980485
+      },
+      "hunter": {
+       "n": 58,
+       "hit": 0.6206896551724138,
+       "target_nll": 0.9172574494709547
+      }
+     }
+    }
+   },
+   "gaps": [
+    "No official DVM code was available; this is a re-implementation from the paper text.",
+    "Predictor is zero-shot Qwen3-4B, not ChatGLM3-6B SFT+DPO; no DPO.",
+    "Decider is trained by supervised proxy, not PPO with self-play rollouts.",
+    "Decision-chain reward (DC,WR) and win-rate-constrained reward are not trained.",
+    "Discussor is a Qwen generation demo only; speech is not scored by this benchmark.",
+    "Track A world-level belief is not evaluated; decision-only per BENCHMARK_PROTOCOL."
+   ],
+   "git_rev": ""
+  }
+ },
+ "MaKTO_MARBO": {
+  "status": "MaKTO Track B proxy done; MARBO not separately run",
+  "result": {
+   "method": "MaKTO-Werewolf (v3 prompt, Qwen3-4B-Instruct-2507 + MaKTO LoRA)",
+   "track": "B decision",
+   "decision_only": true,
+   "model": "Qwen3-4B-Instruct-2507",
+   "adapter": "results/head_to_head/qwen4b_makto_lora_2ksteps.pt",
+   "protocol": {
+    "data": "FanLang-9 confirmation games 0-299",
+    "eval_points": 2716,
+    "gate_points": 2623,
+    "gate_range": "confirmation games 300-599",
+    "distribution": "softmax over candidate next-token log-probs after MaKTO v3 answer prefix; per-kind temperature tuned on gate",
+    "target": {
+     "vote": [
+      0
+     ],
+     "witch": [
+      0
+     ],
+     "hunter": [
+      0
+     ],
+     "kill": [
+      1,
+      2,
+      3
+     ],
+     "check": [
+      0
+     ]
+    }
+   },
+   "tuning": {
+    "vote": {
+     "temperature": 0.7,
+     "gate_target_nll": 1.0356777911147232,
+     "n": 1448
+    },
+    "witch": {
+     "temperature": 0.9,
+     "gate_target_nll": 1.0956242025167082,
+     "n": 281
+    },
+    "kill": {
+     "temperature": 2.5,
+     "gate_target_nll": 0.7904568937809715,
+     "n": 522
+    },
+    "check": {
+     "temperature": 6.0,
+     "gate_target_nll": 1.1513421543908722,
+     "n": 302
+    },
+    "hunter": {
+     "temperature": 0.5,
+     "gate_target_nll": 1.0678890255590285,
+     "n": 70
+    }
+   },
+   "calibration": {
+    "mode": "mean_bias",
+    "gate_compare": {
+     "raw": {
+      "hit": 0.3903926801372474,
+      "target_nll": 1.0671051297907348
+     },
+     "mean_bias": {
+      "hit": 0.43804803659931374,
+      "target_nll": 1.0478561262890993
+     }
+    },
+    "mean_bias": {
+     "vote": {
+      "1": -12.704617956248788,
+      "2": -12.920875648600552,
+      "3": -13.262694271120882,
+      "4": -12.869292509299202,
+      "5": -13.520215247350222,
+      "6": -13.382590218569424,
+      "7": -12.151532185205102,
+      "8": -12.833958756257573,
+      "9": -11.881028894119337
+     },
+     "witch": {
+      "1": -8.312002726651112,
+      "2": -8.262911380977805,
+      "3": -7.321305547441755,
+      "4": -7.388009487457995,
+      "5": -7.028433270179308,
+      "6": -6.574336868891784,
+      "7": -5.055271059859033,
+      "8": -5.549189485575818,
+      "9": -5.047241098740521
+     },
+     "kill": {
+      "1": -4.116530933218487,
+      "2": -3.8287545871111304,
+      "3": -2.5470271541138567,
+      "4": -2.3056086065240406,
+      "5": -2.573918578463517,
+      "6": -2.260788936907634,
+      "7": -1.8642998753041566,
+      "8": -1.5632040498527229,
+      "9": -1.8145834946018808
+     },
+     "hunter": {
+      "1": -4.8987486145713115,
+      "2": -4.880731718106703,
+      "3": -3.807307853255161,
+      "4": -3.944425799629905,
+      "5": -4.086347021839836,
+      "6": -3.864367466223867,
+      "7": -2.845921513826951,
+      "8": -2.396835700670878,
+      "9": -2.5925125324207805
+     },
+     "check": {
+      "1": -11.692924912212884,
+      "2": -11.426790800961582,
+      "3": -10.569770889079317,
+      "4": -10.605606842535147,
+      "5": -10.753330362165297,
+      "6": -10.289903325504726,
+      "7": -8.875388827690712,
+      "8": -8.743868050367936,
+      "9": -8.731157055513107
+     }
+    },
+    "tuned": {
+     "vote": {
+      "temperature": 0.7,
+      "gate_target_nll": 1.0356777911147232,
+      "n": 1448
+     },
+     "witch": {
+      "temperature": 0.9,
+      "gate_target_nll": 1.0956242025167082,
+      "n": 281
+     },
+     "kill": {
+      "temperature": 2.5,
+      "gate_target_nll": 0.7904568937809715,
+      "n": 522
+     },
+     "check": {
+      "temperature": 6.0,
+      "gate_target_nll": 1.1513421543908722,
+      "n": 302
+     },
+     "hunter": {
+      "temperature": 0.5,
+      "gate_target_nll": 1.0678890255590285,
+      "n": 70
+     }
+    }
+   },
+   "gate": {
+    "n": 2623,
+    "hit": 0.43804803659931374,
+    "target_nll": 1.0478561262890993,
+    "by_kind": {
+     "vote": {
+      "n": 1448,
+      "hit": 0.42955801104972374,
+      "target_nll": 1.035677791114723
+     },
+     "witch": {
+      "n": 281,
+      "hit": 0.44483985765124556,
+      "target_nll": 1.0956242025167082
+     },
+     "kill": {
+      "n": 522,
+      "hit": 0.524904214559387,
+      "target_nll": 0.7904568937809715
+     },
+     "hunter": {
+      "n": 70,
+      "hit": 0.5,
+      "target_nll": 1.0678890255590285
+     },
+     "check": {
+      "n": 302,
+      "hit": 0.3079470198675497,
+      "target_nll": 1.5020663790470004
+     }
+    }
+   },
+   "n": 2716,
+   "hit": 0.4112665684830633,
+   "target_nll": 1.0155536267175627,
+   "by_kind": {
+    "vote": {
+     "n": 1526,
+     "hit": 0.39711664482306686,
+     "target_nll": 1.0565909416291792
+    },
+    "witch": {
+     "n": 282,
+     "hit": 0.37943262411347517,
+     "target_nll": 1.10415580650739
+    },
+    "kill": {
+     "n": 554,
+     "hit": 0.4729241877256318,
+     "target_nll": 0.8174986103825896
+    },
+    "check": {
+     "n": 296,
+     "hit": 0.3716216216216216,
+     "target_nll": 1.0904937050079462
+    },
+    "hunter": {
+     "n": 58,
+     "hit": 0.5517241379310345,
+     "target_nll": 1.0143718787824474
+    }
+   },
+   "reference_uniform": {
+    "expected_hit": 0.3707114804684761,
+    "target_nll": 1.027041586079592
+   },
+   "hit_ci95": [
+    0.3928479381443299,
+    0.43114874815905746
+   ],
+   "target_nll_ci95": [
+    1.0026061172472158,
+    1.0290845682212861
+   ],
+   "marbo": {
+    "status": "not_run",
+    "reason": "MARBO official code requires sequential state-reconstruction / belief-memory calls per game; no trained MARBO checkpoint is available. A no-belief run would be MaKTO-English, not MARBO. See NOTES.md section 6."
+   }
+  },
+  "training": {
+   "method": "MaKTO-Werewolf native environment",
+   "replacement_model": "Qwen/Qwen3-4B-Instruct-2507",
+   "model_params": "4B, bf16, one RTX 3090 (GPU1)",
+   "server": "baselines/qwen_openai_server.py, http://127.0.0.1:8101/v1",
+   "agent_patch": "baselines/makto_qwen: local agent type via openai.OpenAI base_url",
+   "native_role_set": "3 Werewolf / 1 Seer / 1 Guard / 1 Witch / 3 Villager",
+   "games": [
+    {
+     "id": 1,
+     "result": "Villager win",
+     "wall_clock_sec": 109.4
+    },
+    {
+     "id": 2,
+     "result": "Werewolf win",
+     "wall_clock_sec": 65.2
+    },
+    {
+     "id": 3,
+     "result": "Villager win",
+     "wall_clock_sec": 30.8
+    }
+   ],
+   "summary": {
+    "n": 3,
+    "villager_wins": 2,
+    "werewolf_wins": 1
+   },
+   "note": "Smoke test only; not a reproduction of the MaKTO 14B trained policy. The fourth game was stopped after the loop was terminated; only completed games are counted.",
+   "log_root": "results/head_to_head/makto_qwen_pilot_logs",
+   "training_pilot": {
+    "base_model": "Qwen3-4B-Instruct-2507",
+    "data": "ReneeYe/werewolf_game_reasoning train_zh.parquet, 2000 examples",
+    "method": "LoRA rank 16 on q_proj/v_proj, 5,898,240 trainable params",
+    "steps": 300,
+    "max_len": 1024,
+    "batch": 1,
+    "lr": 0.0001,
+    "wall_clock_sec": 108,
+    "final_step_loss": 1.1628,
+    "adapter": "results/head_to_head/qwen4b_makto_lora_pilot.pt",
+    "log": "results/head_to_head/train_pilot.log"
+   },
+   "training_pilot_2k": {
+    "base_model": "Qwen3-4B-Instruct-2507",
+    "data": "train_zh.parquet 2000 examples",
+    "steps": 2000,
+    "wall_clock_sec": 736,
+    "final_step_loss": 0.6479,
+    "adapter": "results/head_to_head/qwen4b_makto_lora_2ksteps.pt",
+    "log": "results/head_to_head/train_2ksteps.log"
+   },
+   "lora_2k_game": {
+    "result": "Villager win",
+    "wall_clock_sec": 61.0,
+    "log": "results/head_to_head/makto_qwen_pilot_logs/game_lora2k_1"
+   },
+   "decision_benchmark": {
+    "method": "MaKTO-Werewolf (v3 prompt, Qwen3-4B-Instruct-2507 + MaKTO LoRA)",
+    "temperature": 1.0,
+    "n": 2716,
+    "hit": 0.39690721649484534,
+    "target_nll": 1.1723211091813213,
+    "by_kind": {
+     "vote": {
+      "n": 1526,
+      "hit": 0.3984272608125819,
+      "target_nll": 1.1691343843267652
+     },
+     "witch": {
+      "n": 282,
+      "hit": 0.32978723404255317,
+      "target_nll": 1.2422539810283317
+     },
+     "kill": {
+      "n": 554,
+      "hit": 0.45126353790613716,
+      "target_nll": 1.0873821766669791
+     },
+     "check": {
+      "n": 296,
+      "hit": 0.3614864864864865,
+      "target_nll": 1.2298578881219904
+     },
+     "hunter": {
+      "n": 58,
+      "hit": 0.3448275862068966,
+      "target_nll": 1.4338237697624014
+     }
+    }
+   }
+  },
+  "marbo_proxy": {
+   "method": "MARBO-style relational belief grounding proxy (MaKTO + Qwen3-4B Predictor beliefs)",
+   "track": "B decision",
+   "w_predictor": 0.3,
+   "gate": {
+    "n": 2623,
+    "hit": 0.4338543652306519,
+    "target_nll": 1.1580536624561726,
+    "by_kind": {
+     "vote": {
+      "n": 1448,
+      "hit": 0.39986187845303867,
+      "target_nll": 1.1510924890491712
+     },
+     "witch": {
+      "n": 281,
+      "hit": 0.3914590747330961,
+      "target_nll": 1.400843640362815
+     },
+     "kill": {
+      "n": 522,
+      "hit": 0.5823754789272031,
+      "target_nll": 0.7831679980926476
+     },
+     "hunter": {
+      "n": 70,
+      "hit": 0.4142857142857143,
+      "target_nll": 1.647542608868383
+     },
+     "check": {
+      "n": 302,
+      "hit": 0.3841059602649007,
+      "target_nll": 1.5000466619610622
+     }
+    }
+   },
+   "eval": {
+    "n": 2716,
+    "hit": 0.4333578792341679,
+    "target_nll": 1.1007438849785331,
+    "by_kind": {
+     "vote": {
+      "n": 1526,
+      "hit": 0.3977719528178244,
+      "target_nll": 1.159431050834561
+     },
+     "witch": {
+      "n": 282,
+      "hit": 0.41134751773049644,
+      "target_nll": 1.2893144973172843
+     },
+     "kill": {
+      "n": 554,
+      "hit": 0.5487364620938628,
+      "target_nll": 0.8111724611734089
+     },
+     "check": {
+      "n": 296,
+      "hit": 0.4189189189189189,
+      "target_nll": 1.0791610478807845
+     },
+     "hunter": {
+      "n": 58,
+      "hit": 0.4482758620689655,
+      "target_nll": 1.5158742434810506
+     }
+    }
+   },
+   "note": "Not official MARBO: uses Qwen3-4B predictor state reconstruction over public history and MaKTO v3 candidate scoring; no sequential MARBO memory/checkpoint."
+  }
+ }
+}

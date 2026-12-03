@@ -1,0 +1,74 @@
+{
+ "v1": {
+  "n": 2716,
+  "hit": 0.4385125184094256,
+  "target_nll": 1.0090552109234818,
+  "by_kind": {
+   "vote": {
+    "n": 1526,
+    "hit": 0.43119266055045874,
+    "target_nll": 1.0349619444714397
+   },
+   "witch": {
+    "n": 282,
+    "hit": 0.4219858156028369,
+    "target_nll": 1.0885473199118634
+   },
+   "kill": {
+    "n": 554,
+    "hit": 0.5270758122743683,
+    "target_nll": 0.8167708289154767
+   },
+   "check": {
+    "n": 296,
+    "hit": 0.375,
+    "target_nll": 1.1069905535924986
+   },
+   "hunter": {
+    "n": 58,
+    "hit": 0.1896551724137931,
+    "target_nll": 1.2777834190872528
+   }
+  },
+  "method": "Auditing v1 official public",
+  "gamma": 3.0,
+  "eps": 0.8,
+  "conversion": "P(candidate role in target set) under the belief, same as auditing_v1_decisions.json"
+ },
+ "v2": {
+  "n": 2716,
+  "hit": 0.43888070692194403,
+  "target_nll": 1.0023355353258023,
+  "by_kind": {
+   "vote": {
+    "n": 1526,
+    "hit": 0.4351245085190039,
+    "target_nll": 1.0215977835406371
+   },
+   "witch": {
+    "n": 282,
+    "hit": 0.46808510638297873,
+    "target_nll": 1.0653119894731384
+   },
+   "kill": {
+    "n": 554,
+    "hit": 0.48736462093862815,
+    "target_nll": 0.8347730747348849
+   },
+   "check": {
+    "n": 296,
+    "hit": 0.3716216216216216,
+    "target_nll": 1.1098330317055003
+   },
+   "hunter": {
+    "n": 58,
+    "hit": 0.27586206896551724,
+    "target_nll": 1.2412457662497811
+   }
+  },
+  "method": "Auditing v2 official public",
+  "gamma": 1.0,
+  "eps": 0.2,
+  "conversion": "P(candidate role in target set) under the belief, same as auditing_v1_decisions.json"
+ }
+}

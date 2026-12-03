@@ -1,0 +1,239 @@
+{
+ "n_test": 455,
+ "n_pool": 1822,
+ "train_16": {
+  "grail": {
+   "align_rig": -0.006252119807738117,
+   "round_align_marg": 0.5564748869934825,
+   "round_pair_map": 0.07054015636105188,
+   "final_pair_map": 0.08351648351648351,
+   "games": 455.0
+  },
+  "grail_tuned": {
+   "align_rig": -0.03740559278811754,
+   "round_align_marg": 0.556977888610275,
+   "round_pair_map": 0.06734186211798152,
+   "final_pair_map": 0.08278388278388278,
+   "games": 455.0
+  },
+  "logos": {
+   "align_rig": 0.08448661367098491,
+   "round_align_marg": 0.5961161425605935,
+   "round_pair_map": 0.27380952380952384,
+   "final_pair_map": 0.5604395604395606,
+   "games": 455.0
+  },
+  "logos_minus_grail": {
+   "align_rig": [
+    0.09073873067698168,
+    0.0791,
+    0.1034
+   ],
+   "round_pair_map": [
+    0.20587301587301585,
+    0.1837,
+    0.2272
+   ]
+  },
+  "logos_minus_grail_tuned": {
+   "align_rig": [
+    0.12189220552130803,
+    0.1094,
+    0.1361
+   ],
+   "round_pair_map": [
+    0.2104395604395604,
+    0.1891,
+    0.2322
+   ]
+  }
+ },
+ "train_64": {
+  "grail": {
+   "align_rig": -0.01235099631452225,
+   "round_align_marg": 0.5590954560577319,
+   "round_pair_map": 0.08120113717128642,
+   "final_pair_map": 0.11501831501831501,
+   "games": 455.0
+  },
+  "grail_tuned": {
+   "align_rig": -0.012595626947133726,
+   "round_align_marg": 0.559155701155898,
+   "round_pair_map": 0.08386638237384507,
+   "final_pair_map": 0.11868131868131869,
+   "games": 455.0
+  },
+  "logos": {
+   "align_rig": 0.11916258682807286,
+   "round_align_marg": 0.6073723794321855,
+   "round_pair_map": 0.30863539445629,
+   "final_pair_map": 0.6329670329670329,
+   "games": 455.0
+  },
+  "logos_minus_grail": {
+   "align_rig": [
+    0.13151358033643307,
+    0.1166,
+    0.1465
+   ],
+   "round_pair_map": [
+    0.23080586080586077,
+    0.2077,
+    0.2548
+   ]
+  },
+  "logos_minus_grail_tuned": {
+   "align_rig": [
+    0.13175821124717738,
+    0.1169,
+    0.1467
+   ],
+   "round_pair_map": [
+    0.22865689865689864,
+    0.2059,
+    0.2524
+   ]
+  }
+ },
+ "train_256": {
+  "grail": {
+   "align_rig": 0.0026469525198219066,
+   "round_align_marg": 0.5582972206413619,
+   "round_pair_map": 0.09115138592750532,
+   "final_pair_map": 0.12673992673992673,
+   "games": 455.0
+  },
+  "grail_tuned": {
+   "align_rig": 0.0026027713902294636,
+   "round_align_marg": 0.5594105274491303,
+   "round_pair_map": 0.0943496801705757,
+   "final_pair_map": 0.13333333333333333,
+   "games": 455.0
+  },
+  "logos": {
+   "align_rig": 0.1220155879855156,
+   "round_align_marg": 0.6075006747286033,
+   "round_pair_map": 0.3216062544420754,
+   "final_pair_map": 0.6483516483516484,
+   "games": 455.0
+  },
+  "logos_minus_grail": {
+   "align_rig": [
+    0.11936862430014575,
+    0.1058,
+    0.1329
+   ],
+   "round_pair_map": [
+    0.23079365079365083,
+    0.2067,
+    0.255
+   ]
+  },
+  "logos_minus_grail_tuned": {
+   "align_rig": [
+    0.11941280549340613,
+    0.1061,
+    0.1327
+   ],
+   "round_pair_map": [
+    0.22759462759462762,
+    0.2035,
+    0.2519
+   ]
+  }
+ },
+ "train_1024": {
+  "grail": {
+   "align_rig": 0.017681992302338283,
+   "round_align_marg": 0.5772891383626059,
+   "round_pair_map": 0.16808813077469795,
+   "final_pair_map": 0.2989010989010989,
+   "games": 455.0
+  },
+  "grail_tuned": {
+   "align_rig": 0.03380499345560869,
+   "round_align_marg": 0.5935523460520525,
+   "round_pair_map": 0.20859985785358917,
+   "final_pair_map": 0.4051282051282051,
+   "games": 455.0
+  },
+  "logos": {
+   "align_rig": 0.16042647262414297,
+   "round_align_marg": 0.6360337485128374,
+   "round_pair_map": 0.32818052594172,
+   "final_pair_map": 0.6673992673992674,
+   "games": 455.0
+  },
+  "logos_minus_grail": {
+   "align_rig": [
+    0.14274448698134234,
+    0.1261,
+    0.1599
+   ],
+   "round_pair_map": [
+    0.15711843711843718,
+    0.1361,
+    0.1784
+   ]
+  },
+  "logos_minus_grail_tuned": {
+   "align_rig": [
+    0.12662148531559134,
+    0.1109,
+    0.1426
+   ],
+   "round_pair_map": [
+    0.11412698412698416,
+    0.0945,
+    0.135
+   ]
+  }
+ },
+ "train_1822": {
+  "grail": {
+   "align_rig": 0.06059687895079454,
+   "round_align_marg": 0.6150920332410104,
+   "round_pair_map": 0.23702914001421463,
+   "final_pair_map": 0.4945054945054945,
+   "games": 455.0
+  },
+  "grail_tuned": {
+   "align_rig": 0.07708559681971867,
+   "round_align_marg": 0.6315802508579896,
+   "round_pair_map": 0.26901208244491825,
+   "final_pair_map": 0.5728937728937729,
+   "games": 455.0
+  },
+  "logos": {
+   "align_rig": 0.16281403601169586,
+   "round_align_marg": 0.6351184139469032,
+   "round_pair_map": 0.3287135749822317,
+   "final_pair_map": 0.6703296703296703,
+   "games": 455.0
+  },
+  "logos_minus_grail": {
+   "align_rig": [
+    0.10221715689444853,
+    0.0865,
+    0.1175
+   ],
+   "round_pair_map": [
+    0.08543345543345549,
+    0.0633,
+    0.1074
+   ]
+  },
+  "logos_minus_grail_tuned": {
+   "align_rig": [
+    0.0857284395725222,
+    0.07,
+    0.1008
+   ],
+   "round_pair_map": [
+    0.05461538461538462,
+    0.0336,
+    0.0756
+   ]
+  }
+ }
+}

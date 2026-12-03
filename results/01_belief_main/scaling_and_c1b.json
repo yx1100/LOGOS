@@ -1,0 +1,60 @@
+{
+  "date": "2026-09-20",
+  "setup": "dev 600 games / 14,163 release points, split by game 80-20, frozen trunks, seat-addressed readout (own speech + mentions, Chinese numerals included)",
+  "metric": "RIG_joint = 1 - NLL_world / ln(10080)",
+  "note_on_pca": "不同主干的隐层维度差 4 倍，读出头参数量跟着差 4 倍。pca=512 把维度对齐后才能比较主干本身。",
+  "matched_dim_pca512": {
+    "Qwen3.5-0.8B-Base": {
+      "none": 0.1196,
+      "pair": 0.145,
+      "gain": 0.0254,
+      "gate": 0.2045
+    },
+    "Qwen3.5-2B-Base": {
+      "none": 0.1087,
+      "pair": 0.1318,
+      "gain": 0.0231,
+      "gate": 0.2018,
+      "lowrank": 0.0697
+    },
+    "Qwen3.5-4B-Base": {
+      "none": 0.1198,
+      "pair": 0.1431,
+      "gain": 0.0233,
+      "gate": 0.2033
+    },
+    "Qwen3.5-9B-Base": {
+      "none": 0.1288,
+      "pair": 0.1498,
+      "gain": 0.021,
+      "gate": 0.2013
+    }
+  },
+  "full_dim_unmatched": {
+    "Qwen3.5-0.8B-Base": {
+      "none": 0.1159,
+      "pair": 0.1213,
+      "lowrank": 0.1153
+    },
+    "Qwen3.5-2B-Base": {
+      "none": 0.0987,
+      "pair": 0.1078
+    },
+    "Qwen3.5-4B-Base": {
+      "none": 0.0933,
+      "pair": 0.0957,
+      "lowrank": 0.0877
+    },
+    "Qwen3.5-9B-Base": {
+      "none": 0.0977,
+      "pair": 0.1031,
+      "lowrank": 0.0955
+    }
+  },
+  "findings": [
+    "维度对齐后，无交互项的 RIG 在四个主干上是平的（0.109–0.129），0.8B 与 9B 只差 0.009。11 倍参数买不到实质提升，编码器容量不是瓶颈。",
+    "关系特征的成对势能在四个主干上一致带来 +0.021 到 +0.025 的 RIG，相对提升约 20%。门控都学到 0.20 附近。",
+    "由 z 生成的低秩项（两个独立池化座位向量的内积）在 2B 上把 RIG 从 0.1087 压到 0.0697，和关系特征形成对照：同样是成对交互，喂关系证据有用，喂两个独立座位向量有害。",
+    "不做 PCA 时曲线看着是下降的（0.8B 0.1159 > 9B 0.0977），那是探针参数量随隐层维度膨胀造成的过拟合，不是主干表征变差。"
+  ]
+}

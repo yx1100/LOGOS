@@ -1,0 +1,58 @@
+{
+ "audit_v3": {
+  "model": "deepseek-flash",
+  "calls": 9648,
+  "chars": 48844710,
+  "prompt_tokens": 33585415,
+  "cache_hit_tokens": 30890240,
+  "cache_miss_tokens": 2695175,
+  "output_tokens_est": 1254240,
+  "cost_peak_cny": 16.66,
+  "cost_offpeak_cny": 8.33
+ },
+ "audit_acts": {
+  "model": "deepseek-flash",
+  "calls": 9648,
+  "chars": 51048825,
+  "prompt_tokens": 35511789,
+  "cache_hit_tokens": 30890240,
+  "cache_miss_tokens": 4621549,
+  "output_tokens_est": 1254240,
+  "cost_peak_cny": 20.51,
+  "cost_offpeak_cny": 10.26
+ },
+ "wu_flash": {
+  "model": "deepseek-flash",
+  "calls": 1526,
+  "chars": 9736654,
+  "prompt_tokens": 6648640,
+  "cache_hit_tokens": 4895232,
+  "cache_miss_tokens": 1753408,
+  "output_tokens_est": 45780,
+  "cost_peak_cny": 4.07,
+  "cost_offpeak_cny": 2.03
+ },
+ "wu_flash_cot": {
+  "model": "deepseek-flash",
+  "calls": 1526,
+  "chars": 9767174,
+  "prompt_tokens": 6665426,
+  "cache_hit_tokens": 4927744,
+  "cache_miss_tokens": 1737682,
+  "output_tokens_est": 381500,
+  "cost_peak_cny": 6.72,
+  "cost_offpeak_cny": 3.36
+ },
+ "wu_pro": {
+  "model": "deepseek-v4-pro",
+  "calls": 1526,
+  "chars": 9736654,
+  "prompt_tokens": 6648640,
+  "cache_hit_tokens": 4895232,
+  "cache_miss_tokens": 1753408,
+  "output_tokens_est": 45780,
+  "cost_peak_cny": 18.49,
+  "cost_offpeak_cny": 9.24
+ },
+ "_tokenizer": "tools/deepseek_tokenizer/deepseek_v4_tokenizer/tokenizer.json"
+}
